@@ -1,0 +1,119 @@
+"""Generate the exact issue PDF used by the web archive and send it to a private Telegram chat."""
+import contextlib
+import functools
+import http.server
+import json
+import os
+from pathlib import Path
+import re
+import subprocess
+import tempfile
+import threading
+import urllib.error
+import urllib.request
+import uuid
+
+ROOT = Path(__file__).resolve().parents[1]
+DOCS = ROOT / "docs"
+WEEK = re.compile(r"20\d{2}-W(?:0[1-9]|[1-4]\d|5[0-3])")
+
+def select_weeks():
+    manual = os.environ.get("ISSUE_WEEK", "").strip()
+    if manual:
+        if not WEEK.fullmatch(manual) or not (DOCS / manual / "index.html").is_file():
+            raise SystemExit("Semana inexistente o formato no válido.")
+        return [manual]
+    before = os.environ.get("BEFORE_SHA", "")
+    after = os.environ.get("AFTER_SHA", "")
+    if not re.fullmatch(r"[a-f0-9]{40}", before) or not re.fullmatch(r"[a-f0-9]{40}", after) or before == "0" * 40:
+        raise SystemExit("No se puede identificar de forma segura una edición publicada; usa la ejecución manual.")
+    changes = subprocess.check_output(
+        ["git", "diff", "--name-only", before, after, "--", "docs"], cwd=ROOT, text=True
+    ).splitlines()
+    weeks = set()
+    for path in changes:
+        parts = path.split("/")
+        if len(parts) > 2 and WEEK.fullmatch(parts[1]) and (DOCS / parts[1] / "index.html").is_file():
+            weeks.add(parts[1])
+    return sorted(weeks)
+
+class QuietHandler(http.server.SimpleHTTPRequestHandler):
+    def log_message(self, fmt, *args):
+        pass
+
+@contextlib.contextmanager
+def local_site():
+    handler = functools.partial(QuietHandler, directory=str(DOCS))
+    server = http.server.ThreadingHTTPServer(("127.0.0.1", 0), handler)
+    thread = threading.Thread(target=server.serve_forever, daemon=True)
+    thread.start()
+    try:
+        yield f"http://127.0.0.1:{server.server_port}"
+    finally:
+        server.shutdown()
+        server.server_close()
+        thread.join()
+
+def generate_pdf(browser, base_url, week, outdir):
+    path = outdir / f"Research_Tech_{week}.pdf"
+    page = browser.new_page(accept_downloads=True)
+    try:
+        page.goto(f"{base_url}/{week}/index.html", wait_until="networkidle")
+        button = page.locator("[data-download-issue-pdf]").first
+        with page.expect_download(timeout=90000) as download_info:
+            button.click()
+        download_info.value.save_as(path)
+        with path.open("rb") as f:
+            if f.read(5) != b"%PDF-":
+                raise SystemExit(f"El archivo generado para {week} no es un PDF válido.")
+        if path.stat().st_size > 50_000_000:
+            raise SystemExit(f"El PDF de {week} supera el límite de Telegram.")
+        return path
+    finally:
+        page.close()
+
+def send_document(token, chat_id, week, path):
+    boundary = uuid.uuid4().hex
+    chunks = []
+    for key, value in [("chat_id", chat_id), ("caption", f"Research & Tech · {week}")]:
+        chunks.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{key}"\r\n\r\n{value}\r\n'.encode())
+    chunks.append(f'--{boundary}\r\nContent-Disposition: form-data; name="document"; filename="{path.name}"\r\nContent-Type: application/pdf\r\n\r\n'.encode())
+    chunks += [path.read_bytes(), f"\r\n--{boundary}--\r\n".encode()]
+    request = urllib.request.Request(
+        f"https://api.telegram.org/bot{token}/sendDocument",
+        data=b"".join(chunks),
+        headers={"Content-Type": f"multipart/form-data; boundary={boundary}"},
+        method="POST",
+    )
+    try:
+        with urllib.request.urlopen(request, timeout=120) as response:
+            result = json.load(response)
+    except urllib.error.HTTPError as error:
+        raise SystemExit(f"Telegram rechazó {week} (HTTP {error.code}). Comprueba el token, el chat ID y que hayas iniciado el bot.") from None
+    except Exception:
+        raise SystemExit(f"No se pudo confirmar el envío de {week}. Comprueba Telegram antes de repetirlo.") from None
+    if not result.get("ok"):
+        raise SystemExit(f"Telegram no confirmó el envío de {week}.")
+    print(f"Telegram: PDF enviado correctamente para {week}.")
+
+def main():
+    weeks = select_weeks()
+    if not weeks:
+        print("No hay ediciones nuevas o modificadas; no se envía nada.")
+        return
+    token = os.environ.get("TELEGRAM_BOT_TOKEN", "").strip()
+    chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    if not re.fullmatch(r"\d+:[A-Za-z0-9_-]+", token) or not re.fullmatch(r"\d+", chat_id):
+        raise SystemExit("Faltan credenciales válidas para un chat privado.")
+    from playwright.sync_api import sync_playwright
+    with tempfile.TemporaryDirectory() as temp, local_site() as base_url, sync_playwright() as p:
+        browser = p.chromium.launch(headless=True)
+        try:
+            for week in weeks:
+                path = generate_pdf(browser, base_url, week, Path(temp))
+                send_document(token, chat_id, week, path)
+        finally:
+            browser.close()
+
+if __name__ == "__main__":
+    main()
