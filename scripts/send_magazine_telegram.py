@@ -75,7 +75,7 @@ def generate_pdf(browser, base_url, week, outdir):
 def send_document(token, chat_id, week, path):
     boundary = uuid.uuid4().hex
     chunks = []
-    for key, value in [("chat_id", chat_id), ("caption", f"Research & Tech · {week}")]:
+    for key, value in [("chat_id", chat_id), ("caption", f"Research & Tech · {week}\n\nRevista: https://javicond3-formacion.github.io/news-tech/{week}/\nArchivo de ediciones: https://javicond3-formacion.github.io/news-tech/")]:
         chunks.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{key}"\r\n\r\n{value}\r\n'.encode())
     chunks.append(f'--{boundary}\r\nContent-Disposition: form-data; name="document"; filename="{path.name}"\r\nContent-Type: application/pdf\r\n\r\n'.encode())
     chunks += [path.read_bytes(), f"\r\n--{boundary}--\r\n".encode()]
