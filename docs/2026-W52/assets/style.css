@@ -33,3 +33,6 @@ main{max-width:1180px;margin:auto;padding:38px 28px 64px}h1,h2,h3{font-family:va
 .artwork-coverline p{margin:0;color:#f1f5fc;font:400 1.8cqw/1.35 var(--sans);max-width:98%}
 .artwork-cover .cover-actions{justify-content:center}
 @media print{.artwork-cover{break-after:page;padding:0;border:0}.artwork-wrap{max-width:none;width:100%;box-shadow:none}.artwork-cover .cover-actions{display:none!important}}
+[data-download-issue-pdf]{cursor:pointer}
+[data-download-issue-pdf]:disabled{opacity:.58;cursor:wait}
+@media print{[data-download-issue-pdf],.pdf-download-status{display:none!important}}
