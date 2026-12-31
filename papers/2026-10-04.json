@@ -1,0 +1,86 @@
+{
+  "edicion": "2026-10-04",
+  "post": null,
+  "papers": [
+    {
+      "id": "2609.13356",
+      "titulo": "ZGCM-1: A Fully Open and Extremely Efficient Foundation Model for Math and Agentic Search",
+      "autores": null,
+      "fecha": "2026-09-11",
+      "area": "Modelos compactos / agentes",
+      "votos": 263,
+      "url": "https://arxiv.org/abs/2609.13356",
+      "resumen": null
+    },
+    {
+      "id": "2609.29233",
+      "titulo": "Post-Training Leaves Behavioral Shadows on Unrelated Decisions",
+      "autores": null,
+      "fecha": "2026-09-24",
+      "area": "Destilación / sesgos",
+      "votos": 271,
+      "url": "https://arxiv.org/abs/2609.29233",
+      "resumen": null
+    },
+    {
+      "id": "2609.32722",
+      "titulo": "Scaling Properties of Same-Family On-Policy Distillation",
+      "autores": null,
+      "fecha": "2026-09-26",
+      "area": "Destilación / escalado",
+      "votos": 317,
+      "url": "https://arxiv.org/abs/2609.32722",
+      "resumen": null
+    },
+    {
+      "id": "2609.33439",
+      "titulo": "Raven: The Harness of Harnesses for Composable Agentic Intelligence",
+      "autores": null,
+      "fecha": "2026-09-27",
+      "area": "Agentes / orquestación",
+      "votos": 555,
+      "url": "https://arxiv.org/abs/2609.33439",
+      "resumen": null
+    },
+    {
+      "id": "2609.36484",
+      "titulo": "The Teacher Is a Direction, Not a Destination: Extrapolating RL-Induced Representation Residuals in On-Policy Distillation",
+      "autores": null,
+      "fecha": "2026-09-29",
+      "area": "Destilación / representaciones",
+      "votos": 419,
+      "url": "https://arxiv.org/abs/2609.36484",
+      "resumen": null
+    },
+    {
+      "id": "2609.38426",
+      "titulo": "LoopVL: Recurrent Visual Intelligence",
+      "autores": null,
+      "fecha": "2026-09-29",
+      "area": "Razonamiento multimodal",
+      "votos": 453,
+      "url": "https://arxiv.org/abs/2609.38426",
+      "resumen": null
+    },
+    {
+      "id": "2609.39102",
+      "titulo": "False Frontiers: Diagnosing and Mitigating Co-Cheating in Self-Evolving Search Agents",
+      "autores": null,
+      "fecha": "2026-09-30",
+      "area": "Agentes / evaluación",
+      "votos": 391,
+      "url": "https://arxiv.org/abs/2609.39102",
+      "resumen": null
+    },
+    {
+      "id": "2610.01762",
+      "titulo": "OneStreamer: Unifying Perception, Memory, and Proactive Response in Streaming Video Interaction",
+      "autores": null,
+      "fecha": "2026-10-01",
+      "area": "Vídeo / memoria",
+      "votos": 163,
+      "url": "https://arxiv.org/abs/2610.01762",
+      "resumen": null
+    }
+  ]
+}

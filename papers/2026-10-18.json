@@ -1,0 +1,86 @@
+{
+  "edicion": "2026-10-18",
+  "post": null,
+  "papers": [
+    {
+      "id": "2610.21601",
+      "titulo": "Waypoint-OPD: Transferring RL-Induced Policy Shifts via Gated On-Policy Distillation",
+      "autores": null,
+      "fecha": "2026-10-15",
+      "area": "Destilación / aprendizaje por refuerzo",
+      "votos": 667,
+      "url": "https://arxiv.org/abs/2610.21601",
+      "resumen": null
+    },
+    {
+      "id": "2610.18829",
+      "titulo": "OmniCompass: A Holistic Benchmark for Omni-Modal Video Grounding and Understanding",
+      "autores": null,
+      "fecha": "2026-10-13",
+      "area": "Evaluación / vídeo omni-modal",
+      "votos": 577,
+      "url": "https://arxiv.org/abs/2610.18829",
+      "resumen": null
+    },
+    {
+      "id": "2610.18773",
+      "titulo": "Jeva: System One Models from First Principles",
+      "autores": null,
+      "fecha": "2026-10-13",
+      "area": "Arquitectura / toma de decisiones",
+      "votos": 417,
+      "url": "https://arxiv.org/abs/2610.18773",
+      "resumen": null
+    },
+    {
+      "id": "2609.36012",
+      "titulo": "In-Context Learning for Robots: Methods and Applications",
+      "autores": null,
+      "fecha": "2026-09-28",
+      "area": "Robótica / aprendizaje en contexto",
+      "votos": 410,
+      "url": "https://arxiv.org/abs/2609.36012",
+      "resumen": null
+    },
+    {
+      "id": "2609.34309",
+      "titulo": "MaLiang-Harness: A Programmable Path to Image and Video Generation",
+      "autores": null,
+      "fecha": "2026-09-28",
+      "area": "Generación / imagen y vídeo",
+      "votos": 396,
+      "url": "https://arxiv.org/abs/2609.34309",
+      "resumen": null
+    },
+    {
+      "id": "2610.22200",
+      "titulo": "OpenGCUA: Toward a Fully Open Stack for Generalist Computer Use",
+      "autores": null,
+      "fecha": "2026-10-15",
+      "area": "Agentes / uso de ordenador",
+      "votos": 316,
+      "url": "https://arxiv.org/abs/2610.22200",
+      "resumen": null
+    },
+    {
+      "id": "2610.11765",
+      "titulo": "Thinking Inertia: LLMs Keep Thinking When Told Not To",
+      "autores": null,
+      "fecha": "2026-10-08",
+      "area": "Razonamiento / modos sin pensamiento",
+      "votos": 250,
+      "url": "https://arxiv.org/abs/2610.11765",
+      "resumen": null
+    },
+    {
+      "id": "2610.20584",
+      "titulo": "Player-1: Learning to Play from Synthetic Experience",
+      "autores": null,
+      "fecha": "2026-10-14",
+      "area": "Agentes / juegos",
+      "votos": 334,
+      "url": "https://arxiv.org/abs/2610.20584",
+      "resumen": null
+    }
+  ]
+}
