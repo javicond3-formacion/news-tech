@@ -1,0 +1,105 @@
+{
+  "edicion": "2026-09-11",
+  "post": "https://javicond3-formacion.github.io/noticias_tecnologia/2026-09-11-noticias-tecnologia-semana.html",
+  "noticias": [
+    {
+      "titulo": "GPT-6 Astra: nueva generación de inteligencia",
+      "fuente": "OpenAI",
+      "fecha": "2026-09-10",
+      "seccion": "Topics",
+      "tema": "IA/LLM, agentes",
+      "url": "https://openai.com/index/gpt-6-astra/",
+      "resumen": "Fuente oficial"
+    },
+    {
+      "titulo": "Muse: agente personal de IA",
+      "fuente": "Meta",
+      "fecha": "2026-09-08",
+      "seccion": "Topics",
+      "tema": "Agentes, IA personal",
+      "url": "https://about.fb.com/news/2026/09/introducing-muse-personal-ai-agent/",
+      "resumen": "Fuente oficial"
+    },
+    {
+      "titulo": "AlphaGenome Atlas",
+      "fuente": "Google",
+      "fecha": "2026-09-08",
+      "seccion": "Topics",
+      "tema": "IA, datos biomédicos",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/alphagenome-atlas/",
+      "resumen": "9.000 millones de variantes"
+    },
+    {
+      "titulo": "GPT-Live-1 en API",
+      "fuente": "OpenAI",
+      "fecha": "2026-09-10",
+      "seccion": "Topics",
+      "tema": "Multimodal, voz",
+      "url": "https://openai.com/index/introducing-gpt-live-1-in-the-api/",
+      "resumen": "Fuente oficial"
+    },
+    {
+      "titulo": "ToolGrad",
+      "fuente": "Google Research",
+      "fecha": "2026-09-10",
+      "seccion": "Topics",
+      "tema": "Agentes, tool use",
+      "url": "https://research.google/blog/toolgrad-efficient-tool-use-dataset-generation-with-textual-gradients/",
+      "resumen": "Generación eficiente de datos"
+    },
+    {
+      "titulo": "EMMI: inferencia multimodal en edge",
+      "fuente": "arXiv",
+      "fecha": "2026-09-10",
+      "seccion": "Topics",
+      "tema": "Edge/IoT, compresión, multimodal",
+      "url": "https://arxiv.org/abs/2609.11058",
+      "resumen": "32x menos payload; hasta 3,4x"
+    },
+    {
+      "titulo": "Modelo fundacional lunar IBM-NASA",
+      "fuente": "IBM Research",
+      "fecha": "2026-09-10",
+      "seccion": "Topics",
+      "tema": "IA, ciencia abierta, espacio",
+      "url": "https://research.ibm.com/blog/nasa-ibm-lunar-foundation-model",
+      "resumen": "Fuente oficial"
+    },
+    {
+      "titulo": "Blueprint cuántico para firmas ECC-256",
+      "fuente": "IonQ",
+      "fecha": "2026-09-08",
+      "seccion": "General",
+      "tema": "Computación cuántica, seguridad",
+      "url": "https://www.ionq.com/blog/the-first-full-stack-blueprint-for-breaking-256-bit-elliptic-curve-signatures",
+      "resumen": "Fuente oficial"
+    },
+    {
+      "titulo": "Intel y TSMC divergen ante High-NA",
+      "fuente": "Xataka",
+      "fecha": "2026-09-09",
+      "seccion": "General",
+      "tema": "Chips, litografía",
+      "url": "https://www.xataka.com/empresas-y-economia/intel-tsmc-han-tomado-caminos-radicalmente-opuestos-litografia-high-na",
+      "resumen": "Xataka revisado siempre"
+    },
+    {
+      "titulo": "iPhone 18 Pro y A20 Pro",
+      "fuente": "Apple",
+      "fecha": "2026-09-10",
+      "seccion": "General",
+      "tema": "Apple, chips",
+      "url": "https://www.apple.com/",
+      "resumen": "Fuente oficial accesible desde portada"
+    },
+    {
+      "titulo": "PERFIL/CONTEXTO",
+      "fuente": "Web personal",
+      "fecha": null,
+      "seccion": "Fuente extra",
+      "tema": "Contexto de selección",
+      "url": "https://javicond3.github.io/",
+      "resumen": "No aparece en contenido publicado"
+    }
+  ]
+}

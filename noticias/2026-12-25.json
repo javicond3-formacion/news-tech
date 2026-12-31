@@ -1,0 +1,69 @@
+{
+  "edicion": "2026-12-25",
+  "post": "https://javicond3-formacion.github.io/noticias_tecnologia/2026-12-25-noticias-tecnologia-semana.html",
+  "noticias": [
+    {
+      "titulo": "Claude Opus 5.6 y Sonnet 5.6 mejoran en programación sin subir el precio por token",
+      "fuente": "Anthropic y Xataka",
+      "fecha": "2026-12-21",
+      "seccion": "Topics",
+      "tema": "IA, Anthropic, API, evaluación",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "resumen": "Anthropic lanzó los dos modelos el 21 de diciembre. La tarifa de Opus 5.6 sigue en 4 dólares por millón de tokens de entrada y 20 de salida; Sonnet 5.6 cuesta 2 y 10 dólares, respectivamente. Ambos están en los planes de pago de Claude y en su API, y Sonnet 5.6 pasa a ser el modelo por defecto del plan gratuito. La API mantiene el razonamiento activado en ambos; permite ajustar el esfuerzo, pero no desactivarlo."
+    },
+    {
+      "titulo": "OpenAI estrena Voyager y reserva GPT-Ada para un grupo inicial de socios",
+      "fuente": "OpenAI y The AI Report",
+      "fecha": "2026-12-21",
+      "seccion": "Topics",
+      "tema": "IA, OpenAI, hardware, acceso limitado",
+      "url": "https://openai.com/index/voyager/",
+      "resumen": "Voyager da acceso a modelos en desarrollo a un grupo inicial de empresas y centros de investigación. GPT-Ada es el primero: OpenAI prevé que los socios lo usen a través de Codex, su API y plataformas asociadas. Es acceso para participantes del programa, no un lanzamiento general de GPT-Ada."
+    },
+    {
+      "titulo": "Mistral abre la vista previa pública de cuatro modelos Voxtral 3.1",
+      "fuente": "Mistral Docs",
+      "fecha": "2026-12-21",
+      "seccion": "Topics",
+      "tema": "IA, audio, transcripción, API",
+      "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+      "resumen": "La familia está en vista previa pública en la API de Mistral y en AI Studio. Para lotes, Mini Transcribe y Small Transcribe cubren 54 idiomas con diarización y tarifas de 0,0035 y 0,004 dólares por minuto, respectivamente. La API admite archivos de hasta 2 GB para el flujo por lotes; en AI Studio el límite es 1 GB."
+    },
+    {
+      "titulo": "AquaVitis lleva un gemelo digital al riego de viñedos en Canarias",
+      "fuente": "GATE 5.0 / European Cluster Collaboration Platform",
+      "fecha": "2026-12-22",
+      "seccion": "Topics",
+      "tema": "Gemelos digitales, IoT, teledetección, riego",
+      "url": "https://www.clustercollaboration.eu/content/gate-50-projects-aquavitis-digital-twin-make-every-drop-count-canary-islands",
+      "resumen": "Tecnofly Canarias y Bodegas Viñátigo desarrollan un gemelo digital del comportamiento hídrico del viñedo. Combinará datos multiespectrales, térmicos e hiperespectrales de drones con sensores IoT, observación satelital y registros de campo. El objetivo es detectar el estrés hídrico antes y recomendar riego en parcelas con pendientes y microclimas distintos."
+    },
+    {
+      "titulo": "Samsung presenta el Exynos 2700 de 2 nm y diez núcleos",
+      "fuente": "Samsung Semiconductor y Xataka",
+      "fecha": "2026-12-22",
+      "seccion": "General",
+      "tema": "Samsung, semiconductores, 2 nm",
+      "url": "https://semiconductor.samsung.com/processor/mobile-processor/exynos-2700/",
+      "resumen": "El Exynos 2700 usa el proceso de 2 nm de segunda generación de Samsung, con dos núcleos Arm C2-Ultra y ocho C2-Pro, GPU Xclipse 970 y empaquetado con el procesador y la DRAM uno al lado del otro. Samsung anuncia hasta un 19 % más de rendimiento de CPU; es una cifra del fabricante, no una prueba de un teléfono comercial. Xataka lo apunta como candidato para el Galaxy S27, pero la ficha del chip no confirma qué móviles ni qué mercados lo recibirán."
+    },
+    {
+      "titulo": "La siguiente generación de Galileo podrá cambiar sus señales desde órbita",
+      "fuente": "ESA y The Verge",
+      "fecha": "2026-12-21",
+      "seccion": "General",
+      "tema": "ESA, Galileo, navegación satelital",
+      "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
+      "resumen": "La ESA prevé incorporar 16 satélites de segunda generación a Galileo. Sus generadores de señales podrán crear nuevas señales de navegación mediante reprogramación en órbita. Airbus ya ha probado su primer módulo generador y Thales Alenia Space ha ensayado el suyo con un modelo del satélite. La integración completa de los primeros satélites de vuelo está prevista para 2027. Lo anunciado son avances de desarrollo, no una nueva capacidad ya activa para los receptores."
+    },
+    {
+      "titulo": "SpaceX recupera las dos etapas de Starship en el vuelo 16",
+      "fuente": "SpaceX y Spaceflight Now",
+      "fecha": "2026-12-21/22",
+      "seccion": "General",
+      "tema": "SpaceX, Starship, reutilización",
+      "url": "https://www.spacex.com/launches/starship-flight-16/",
+      "resumen": "La torre de Starbase capturó el propulsor Super Heavy V3 el 21 de diciembre y la etapa superior el 22, tras unas 22 horas en el espacio. Durante el vuelo, la nave entró en órbita y desplegó 24 satélites Starlink V3. Spaceflight Now corrobora la doble captura en una sola misión. El hito acredita la recuperación de las dos etapas; no demuestra por sí solo que puedan volver a volar de inmediato."
+    }
+  ]
+}

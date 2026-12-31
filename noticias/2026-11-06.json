@@ -1,0 +1,69 @@
+{
+  "edicion": "2026-11-06",
+  "post": "https://javicond3-formacion.github.io/noticias_tecnologia/2026-11-06-noticias-tecnologia-semana.html",
+  "noticias": [
+    {
+      "titulo": "GPT-6 Cyber: el modelo Critical de OpenAI para ciberseguridad",
+      "fuente": "OpenAI y Xataka",
+      "fecha": "2026-11-05",
+      "seccion": "Topics",
+      "tema": "IA, ciberseguridad, agentes",
+      "url": "https://openai.com/index/introducing-gpt-6-cyber",
+      "resumen": "OpenAI ha anunciado oficialmente GPT-6 Cyber el 5 de noviembre de 2026, un nuevo modelo frontera de ciberseguridad entrenado específicamente para encontrar y validar vulnerabilidades explotables dentro del alcance fijado por los investigadores. Según reportan OpenAI y la publicación especializada Xataka, el sistema ha sido clasificado en el nivel Critical de su Preparedness Framework, superando la categoría High de GPT-5.6 Cyber."
+    },
+    {
+      "titulo": "Gemini Omni 1.2 Flash: vídeo de 15 segundos, GA y un 30% más barato",
+      "fuente": "Google y Google Cloud",
+      "fecha": "2026-11-05",
+      "seccion": "Topics",
+      "tema": "IA, vídeo generativo",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/",
+      "resumen": "Google ha anunciado oficialmente la disponibilidad general del modelo multimodal Gemini Omni 1.2 Flash tanto en la API de Gemini como en la plataforma Google Cloud, según detallan las publicaciones vertidas en el blog de Google y en el blog de Google Cloud con fecha del 5 de noviembre de 2026."
+    },
+    {
+      "titulo": "Kimi K3.1 Pro abre sus pesos: MoE de 2,8T con contexto de 1M",
+      "fuente": "Hugging Face y TechNode",
+      "fecha": "2026-11-04",
+      "seccion": "Topics",
+      "tema": "IA, open weights, Moonshot",
+      "url": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+      "resumen": "Moonshot AI ha liberado formalmente los pesos abiertos de Kimi K3.1 Pro en la plataforma Hugging Face, consolidándolo como su modelo insignia agéntico y nativamente multimodal más potente dentro de la clase de tres billones de parámetros. La publicación de los pesos, fechada entre el 4 y el 5 de noviembre de 2026 y reportada por el portal especializado TechNode, sucede a su disponibilidad previa en las aplicaciones y la API oficial, marcando la introducción del primer modelo de la serie K3.1. El sistema ha sido post-entrenado a partir del modelo base Kimi K3 mediante un esquema masivo de aprendizaje por refuerzo conjunto enfocado en cientos de dominios de aplicación."
+    },
+    {
+      "titulo": "Google avala la deuda del campus de ~19.000 M$ que TeraWulf arrienda a Anthropic",
+      "fuente": "TeraWulf y SEC (8-K)",
+      "fecha": "2026-11-04",
+      "seccion": "Topics",
+      "tema": "IA, infraestructura, datacenters",
+      "url": "https://investors.terawulf.com/news-events/press-releases/detail/148/terawulf-secures-google-credit-backstop-for-project-financing-in-support-of-19-billion-anthropic-lease-executes-definitive-fluor-epc-agreement",
+      "resumen": "El 4 de noviembre de 2026, TeraWulf Inc. anunció mediante un informe Formulario 8-K presentado ante la SEC la firma de acuerdos de soporte crediticio con Google LLC. Este esquema estructurado mitiga el riesgo de contraparte y optimiza la financiación de deuda destinada al campus de centros de datos Justified Data en Hawesville, Kentucky. La operación respalda los compromisos de arrendamiento a 20 años asumidos por Anthropic, PBC por un importe estimado de 19.000 millones de dólares para operar 401 MW de potencia en computación de alto rendimiento."
+    },
+    {
+      "titulo": "Jueves negro tecnológico: el Nasdaq castiga a la IA y complica la OPV de Anthropic",
+      "fuente": "Xataka (dos piezas)",
+      "fecha": "2026-11-05",
+      "seccion": "Topics",
+      "tema": "IA, mercados, OPV Anthropic",
+      "url": "https://www.xataka.com/empresas-y-economia/hundimiento-historico-bolsa-estadounidense-grandes-tecnologicas-se-dejan-a-esta-hora-9-19",
+      "resumen": "Jueves negro en Wall Street: la sesión bursátil del 5 de noviembre de 2026 concluyó con un severo descalabro del Nasdaq del -5,5% al cierre, marcando su peor jornada desde abril de 2025 y situándose más de un 10% por debajo de su récord del 6 de octubre. El desplome supuso unos 2,5 billones de dólares perdidos en una sola jornada, impulsado por las fuertes caídas de Nvidia (-9,3%), AMD (-15,5%) y el retroceso del índice de chips del -12,3%."
+    },
+    {
+      "titulo": "El Congreso de EE.UU. cita a Jensen Huang por un presunto caso de espionaje chino",
+      "fuente": "Comité del Congreso y Ars Technica",
+      "fecha": "2026-11-06",
+      "seccion": "General",
+      "tema": "Chips, NVIDIA, seguridad nacional",
+      "url": "https://chinaselectcommittee.house.gov/media/press-releases/moolenaar-mast-and-crawford-seek-briefing-from-jensen-huang-on-ties-to-chinese-intelligence-asset",
+      "resumen": "La citación a Jensen Huang por el Congreso de EE. UU., hecha pública el 5-6 de noviembre de 2026 según reportó Ars Technica y el propio comité del Congreso, ha generado una gran conmoción en la industria de los semiconductores. En una acción coordinada, los presidentes Moolenaar (comité sobre China), Mast (Asuntos Exteriores) y Crawford (Inteligencia) solicitan una comparecencia conjunta a puerta cerrada el 18 de noviembre y exigen respuesta antes del 11 para evaluar posibles vulnerabilidades de seguridad nacional."
+    },
+    {
+      "titulo": "CISA marca como explotado un fallo de Apple de 2024 vinculado a APT29",
+      "fuente": "The Hacker News y SC Media",
+      "fecha": "2026-11-05",
+      "seccion": "General",
+      "tema": "Seguridad, Apple, CISA KEV",
+      "url": "https://thehackernews.com/2026/11/hackers-exploit-patched-apple-flaw-to.html",
+      "resumen": "La Agencia de Ciberseguridad y Seguridad de la Infraestructura (CISA) de EE. UU. ha anunciado oficialmente este 5 de noviembre de 2026 la incorporación de la vulnerabilidad CVE-2024-27834 que afecta a múltiples productos de Apple a su catálogo de Vulnerabilidades Explotadas Conocidas (KEV). Se trata de un fallo de autenticación indebida clasificado con una gravedad de puntuación CVSS de 5,5, el cual permite a un atacante con capacidad previa de lectura y escritura arbitrarias en memoria eludir el mecanismo de defensa Pointer Authentication (PAC)."
+    }
+  ]
+}

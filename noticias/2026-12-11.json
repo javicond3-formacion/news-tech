@@ -1,0 +1,69 @@
+{
+  "edicion": "2026-12-11",
+  "post": "https://javicond3-formacion.github.io/noticias_tecnologia/2026-12-11-noticias-tecnologia-semana.html",
+  "noticias": [
+    {
+      "titulo": "Meta lanza en España Muse, su agente personal de IA",
+      "fuente": "Xataka y Europa Press",
+      "fecha": "2026-12-07/08",
+      "seccion": "Topics",
+      "tema": "IA, agentes, Meta, España",
+      "url": "https://www.xataka.com/robotica-e-ia/meta-lanza-espana-muse-su-agente-ia-gratuito-capaz-realizar-compras-gestionar-correos-reservar-viajes",
+      "resumen": "Según información publicada por Europa Press y Xataka, Meta anunció el 7 de diciembre la disponibilidad en España de su agente personal de inteligencia artificial, Muse. Está disponible para adultos con cuenta de Meta en iOS, Android, la web y WhatsApp. La mayoría de las tareas cotidianas son gratuitas; los planes de pago amplían las opciones. La arquitectura de despliegue se apoya en el modelo Muse Spark y asigna a cada agente un entorno virtual dedicado en la nube que permite procesar tareas de forma remota y persistente tras cerrar la aplicación."
+    },
+    {
+      "titulo": "Google Cloud despliega el agente Gemini y sus minis para empresas",
+      "fuente": "Google Cloud: Gemini agent y Google Cloud: conectores",
+      "fecha": "2026-12-09",
+      "seccion": "Topics",
+      "tema": "IA, agentes, Google Cloud, datos",
+      "url": "https://cloud.google.com/blog/products/ai-machine-learning/whats-new-gemini-agent",
+      "resumen": "Google Cloud, según ha anunciado su consejero delegado Thomas Kurian, ha iniciado el despliegue global de su agente Gemini en entornos corporativos. La plataforma introduce los denominados minis, agentes especializados diferenciados según su ámbito de uso y permisos. Mientras los minis personales operan como extensiones individuales bajo los permisos del propio usuario, los minis de equipo disponen de una identidad corporativa verificada propia y cuenta dedicada en Workspace, sin acceso por defecto a datos privados salvo aquellos explícitamente compartidos."
+    },
+    {
+      "titulo": "Gemini Transcribe separa la transcripción en directo y por lotes",
+      "fuente": "Google y Google DeepMind: ficha técnica",
+      "fecha": "2026-12-10",
+      "seccion": "Topics",
+      "tema": "IA, voz, transcripción, Gemini",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/",
+      "resumen": "Google DeepMind ha lanzado Gemini Transcribe 1 y Gemini Transcribe Live 1, dos modelos de procesamiento de voz a texto derivados de Gemini 3 Pro. Gemini Transcribe 1 está optimizado para el procesamiento por lotes de audios pregrabados de hasta 8 horas, con marcas de tiempo por palabra y un contexto de hasta un millón de tokens. Gemini Transcribe Live 1 está pensado para el reconocimiento en tiempo real en llamadas y agentes de voz."
+    },
+    {
+      "titulo": "La UE pacta las reglas del euro digital, aún pendiente de aprobación formal",
+      "fuente": "Consejo de la UE y Parlamento Europeo",
+      "fecha": "2026-12-10",
+      "seccion": "Topics",
+      "tema": "UE, pagos, euro digital, BCE",
+      "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/single-currency-package-council-and-parliament-secure-agreement-on-digital-euro-and-cash-safeguards/",
+      "resumen": "El Parlamento Europeo y el Consejo de la Unión Europea alcanzaron el 10 de diciembre un acuerdo político provisional sobre el marco regulatorio del euro digital. La normativa establece una arquitectura dual: una modalidad en línea procesada mediante un sistema basado en cuentas y una variante fuera de línea ejecutada directamente en dispositivos de almacenamiento local, lo que permitiría pagar sin conexión a internet."
+    },
+    {
+      "titulo": "BepiColombo separa sus dos orbitadores en Mercurio",
+      "fuente": "ESA y JAXA/ISAS",
+      "fecha": "2026-12-09/10",
+      "seccion": "Topics",
+      "tema": "Espacio, Mercurio, ESA, JAXA",
+      "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
+      "resumen": "La Agencia Espacial Europea (ESA) y la Agencia de Exploración Aeroespacial de Japón (JAXA) han confirmado la separación con éxito de los dos orbitadores de la misión BepiColombo tras ocho años de viaje. El desacoplamiento entre el Mercury Planetary Orbiter (MPO) y la sonda Mio se produjo a las 23:47 CET del 9 de diciembre a 8.847 km de la superficie mercuriana. El cambio en la señal Doppler fue un primer indicio de la separación; la telemetría y las comprobaciones posteriores confirmaron la posición y el estado de ambas naves. El equipo de control siguió la maniobra desde unos 200 millones de kilómetros."
+    },
+    {
+      "titulo": "NVIDIA estrena Reflex 2 con Frame Warp en THE FINALS",
+      "fuente": "NVIDIA y The Verge",
+      "fecha": "2026-12-09/10",
+      "seccion": "Topics",
+      "tema": "GPU, NVIDIA, latencia, videojuegos",
+      "url": "https://www.nvidia.com/en-us/geforce/news/reflex-2-frame-warp-available-now-in-the-finals/",
+      "resumen": "NVIDIA ha anunciado la disponibilidad de Reflex 2 con Frame Warp en THE FINALS, introduciendo una tecnología orientada a reducir la latencia del PC en la rotación de cámara. La mejora de Frame Warp se aplica al giro de cámara, no a la latencia del clic del ratón. Para lograrlo, Frame Warp toma la posición de cámara más reciente calculada por la CPU e intercepta el fotograma generado por la GPU justo antes de enviarlo a la pantalla, deformándolo hacia dicha ubicación y rellenando los huecos mediante un algoritmo predictivo de reconstrucción de imagen respaldado por datos de profundidad y color previos."
+    },
+    {
+      "titulo": "Quick Share ya funciona con AirDrop en más de 70 dispositivos Android",
+      "fuente": "9to5Google y Hipertextual",
+      "fecha": "2026-12-08/09",
+      "seccion": "Topics",
+      "tema": "Android, Apple, AirDrop, Quick Share",
+      "url": "https://9to5google.com/2026/12/08/android-airdrop-expansion-list-of-devices/",
+      "resumen": "Google amplió la lista de dispositivos que pueden intercambiar archivos con AirDrop a través de Quick Share. Según 9to5Google e Hipertextual, son ya más de 70, entre ellos móviles y tabletas de marcas como Samsung, Google, Motorola y Lenovo. La compatibilidad se comprueba por modelo, no por marca."
+    }
+  ]
+}

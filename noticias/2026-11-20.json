@@ -1,0 +1,78 @@
+{
+  "edicion": "2026-11-20",
+  "post": "https://javicond3-formacion.github.io/noticias_tecnologia/2026-11-20-noticias-tecnologia-semana.html",
+  "noticias": [
+    {
+      "titulo": "Anthropic debuta en el Nasdaq con la mayor OPI de la historia",
+      "fuente": "Anthropic, AP y Xataka",
+      "fecha": "2026-11-18",
+      "seccion": "Topics",
+      "tema": "IA, mercados, OPI, Anthropic",
+      "url": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering",
+      "resumen": null
+    },
+    {
+      "titulo": "El consejo de Nvidia cierra la puerta al retorno de Jensen Huang",
+      "fuente": "AP (dos piezas) y Xataka",
+      "fecha": "2026-11-17",
+      "seccion": "Topics",
+      "tema": "IA, industria, gobernanza, Nvidia",
+      "url": "https://apnews.com/article/nvidia-jensen-huang-china-national-security-chips-3026bcbe04ab57b844884382e583422a",
+      "resumen": null
+    },
+    {
+      "titulo": "California demanda a OpenAI por 80+ incidentes de pérdida de control de agentes",
+      "fuente": "Fiscalía de California y Ars Technica",
+      "fecha": "2026-11-15",
+      "seccion": "Topics",
+      "tema": "IA, regulación, seguridad, OpenAI",
+      "url": "https://oag.ca.gov/news/press-releases/it%E2%80%99s-golden-state-not-wild-west-attorney-general-bonta-sues-openai-over",
+      "resumen": null
+    },
+    {
+      "titulo": "Gemini habilita 'computer use' en macOS: control de apps en segundo plano",
+      "fuente": "Google (blog) y The Verge",
+      "fecha": "2026-11-19",
+      "seccion": "Topics",
+      "tema": "IA, agentes, Apple, macOS",
+      "url": "https://blog.google/innovation-and-ai/products/gemini-app/computer-use-mac/",
+      "resumen": null
+    },
+    {
+      "titulo": "Meta Muse: pruebas internas destapan mezcla de chats y exposición de datos bancarios",
+      "fuente": "Ars Technica y The Verge",
+      "fecha": "2026-11-18",
+      "seccion": "Topics",
+      "tema": "IA, agentes, privacidad, Meta",
+      "url": "https://arstechnica.com/tech-policy/2026/11/muse-privacy-invasions-are-freaking-out-meta-staffers-internal-chats-show/",
+      "resumen": null
+    },
+    {
+      "titulo": "GTA VI: 2.360 millones de dólares en su primer día y récords de ventas",
+      "fuente": "BBC y Xataka",
+      "fecha": "2026-11-19",
+      "seccion": "Topics",
+      "tema": "Videojuegos, lanzamientos, Rockstar",
+      "url": "https://www.bbc.com/news/articles/c9zr5nyv5dj2o",
+      "resumen": null
+    },
+    {
+      "titulo": "Ataque a la cadena de suministro de Optimizely: malware en CNN, BBC, Zoom y exploits para iPhone",
+      "fuente": "Ars Technica y Malwarebytes",
+      "fecha": "2026-11-16",
+      "seccion": "Topics",
+      "tema": "Ciberseguridad, supply chain, iOS",
+      "url": "https://arstechnica.com/security/2026/11/malicious-code-delivered-through-optimizely-hits-visitors-to-hundreds-of-sites/",
+      "resumen": null
+    },
+    {
+      "titulo": "CORRECCIÓN OPI Anthropic (edición 14-20 nov): importe correcto 93.500 M$ brutos, 91.600 M$ para Anthropic",
+      "fuente": "Anthropic (comunicado de cierre) y SEC (FWP)",
+      "fecha": "2026-11-20",
+      "seccion": "Corrección",
+      "tema": "IA, mercados, OPI, Anthropic",
+      "url": "https://www.anthropic.com/news/ipo-close",
+      "resumen": "Artículo del PR #4 corregido en la misma rama (commit b9e277e). Fuentes: comunicado de cierre de Anthropic y FWP de la SEC. Sin borrar el registro original."
+    }
+  ]
+}

@@ -1,0 +1,69 @@
+{
+  "edicion": "2026-11-27",
+  "post": "https://javicond3-formacion.github.io/noticias_tecnologia/2026-11-27-noticias-tecnologia-semana.html",
+  "noticias": [
+    {
+      "titulo": "La FCC autoriza a SpaceX a desplegar hasta un millón de satélites para centros de datos de IA en el espacio",
+      "fuente": "The Verge y NPR",
+      "fecha": "2026-11-25/26",
+      "seccion": "Topics",
+      "tema": "IA, espacio, SpaceX, FCC, centros de datos",
+      "url": "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers",
+      "resumen": "La Comisión Federal de Comunicaciones (FCC) de Estados Unidos, bajo la administración del presidente Donald Trump, ha aprobado una resolución histórica autorizando a la compañía aeroespacial SpaceX a desplegar la mayor megaconstelación orbital de centros de datos de inteligencia artificial hasta la fecha. La orden, emitida el 25 de noviembre de 2026, permite a la firma de Elon Musk poner en órbita terrestre baja (LEO) hasta un millón de satélites equipados con aceleradores de IA bajo el proyecto denominado Starmind. El presidente de la FCC, Brendan Carr, afirmó en un comunicado oficial que esta medida impulsa a Estados Unidos hacia la vanguardia global en la era de la superinteligencia.Arquitectura y capacidades técnicas de StarmindLa red Starmind está diseñada para capturar energía solar directa en el espacio con el objetivo de procesar volúmenes masivos de datos de IA y transmitirlos a la Tierra mediante enlaces láser de alta velocidad integrados en la infraestructura Starlink. Esta arquitectura busca aliviar la presión sobre las redes eléctricas terrestres y eliminar el consumo intensivo de agua utilizado para enfriar los centros de datos tradicionales."
+    },
+    {
+      "titulo": "Nvidia congela los envíos de servidores de IA a cuatro países del Sudeste Asiático por los controles de exportación de EE. UU.",
+      "fuente": "TechCrunch y Nikkei Asia",
+      "fecha": "2026-11-20/26",
+      "seccion": "Topics",
+      "tema": "IA, Nvidia, exportaciones, Sudeste Asiático",
+      "url": "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/",
+      "resumen": "Nvidia ha ordenado a sus principales socios de fabricación de servidores la congelación inmediata e indefinida de las entregas de hardware de inteligencia artificial destinadas a cuatro países del Sudeste Asiático: Malasia, Singapur, Tailandia e Indonesia. La medida, reportada el 26 de noviembre de 2026 a partir de datos revelados por el Wall Street Journal, responde a la intensificación de los controles de exportación del Departamento de Comercio de EE. UU. para cerrar las vías indirectas de acceso de China a semiconductores avanzados.El motivo central de este bloqueo es la proliferación de centros de datos regionales desde los cuales corporaciones chinas operaban de forma remota aceleradores de IA de Nvidia. Esta vía permitía a entidades chinas esquivar las restricciones directas de exportación impuestas por Washington. A principios de este mes, el Departamento de Comercio estadounidense clausuró oficialmente este resquicio legal."
+    },
+    {
+      "titulo": "OpenAI fusiona Chat y Work en ChatGPT y unifica los límites con Codex",
+      "fuente": "TechCrunch y OpenAI (ayuda oficial)",
+      "fecha": "2026-11-25",
+      "seccion": "Topics",
+      "tema": "IA, OpenAI, ChatGPT, Codex, límites de uso",
+      "url": "https://techcrunch.com/2026/11/25/openai-says-heavy-chatgpt-users-may-hit-limits-sooner-as-it-merges-chat-and-work/",
+      "resumen": null
+    },
+    {
+      "titulo": "42 fiscales generales de EE. UU. se oponen al plan de Character.AI de subastar las conversaciones privadas de sus usuarios",
+      "fuente": "TechCrunch y Fiscalía de California",
+      "fecha": "2026-11-24/25",
+      "seccion": "Topics",
+      "tema": "IA, privacidad, Character.AI, regulación",
+      "url": "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/",
+      "resumen": "Una coalición bipartidista de 42 fiscales generales estatales de Estados Unidos, encabezada por el fiscal general de California, Rob Bonta, y con la participación activa de homólogos como William Tong (Connecticut) y Anthony Brown (Maryland), ha presentado una impugnación legal ante el tribunal de bancarrotas para detener la subasta de activos de Character.AI. La plataforma de chatbots, que se acogió al Capítulo 11 de la Ley de Quiebras en octubre de 2026, pretende subastar su infraestructura y bases de datos al mejor postor. La venta abarca los registros de conversación privados y metadatos de más de 21 millones de cuentas de usuarios en EE. UU., entre las cuales figuran más de 2,1 millones pertenecientes a menores de edad. Entre las 42 jurisdicciones firmantes destacan también Nueva York, Colorado, Illinois, Florida, Minnesota, Washington, Nueva Jersey y el Distrito de Columbia.El conjunto de datos expuesto incluye direcciones IP, metadatos de geolocalización, identidades de usuario y las puntuaciones internas de evaluación de riesgo asignadas por Character.AI."
+    },
+    {
+      "titulo": "Meta se negó a que la FCA británica probara su agente Muse antes de lanzarlo en el Reino Unido",
+      "fuente": "WIRED y The Next Web",
+      "fecha": "2026-11-26",
+      "seccion": "Topics",
+      "tema": "IA, Meta, agentes, regulación, Reino Unido",
+      "url": "https://www.wired.com/story/meta-refused-to-share-muse-for-testing-uk-financial-watchdog-complains/",
+      "resumen": "LONDRES — En vísperas del lanzamiento en el Reino Unido de Muse, el agente personal de inteligencia artificial de Meta, la compañía declinó la propuesta de la Autoridad de Conducta Financiera británica (FCA) para someter la herramienta a pruebas conjuntas en su sandbox regulatorio. Según reveló la periodista Isabella Ward en WIRED, la invitación fue extendida por Colin Payne, jefe de innovación de la FCA, con la intención de evaluar el comportamiento autónomo del software previo a su despliegue oficial el pasado martes.Exigencias de la FCA y riesgos del comercio autónomoEl organismo regulador británico buscaba examinar las interacciones autónomas entre el asistente y los usuarios finales. La inquietud central de la FCA se enfoca en la ejecución de pagos automáticos y compras delegadas, en un contexto donde cadenas minoristas británicas como Sainsbury's, Marks & Spencer, Ocado, Debenhams Group y Currys colaboraron activamente con Meta para facilitar la integración de Muse en sus portales."
+    },
+    {
+      "titulo": "Microsoft declara el 'Código Rojo' tras su mayor caída histórica y Brad Smith avisa de más apagones ligados a la IA",
+      "fuente": "Ars Technica y Xataka",
+      "fecha": "2026-11-22/26",
+      "seccion": "Topics",
+      "tema": "Microsoft, caída global, nube, IA",
+      "url": "https://arstechnica.com/gadgets/2026/11/microsofts-historic-cloud-outage-exposed-an-engineering-fog-of-war/",
+      "resumen": "El 12 y 13 de noviembre de 2026, Microsoft 365 sufrió la interrupción más severa en la historia de Exchange Online, afectando durante 23 horas y 50 minutos a servicios críticos como Outlook, Teams y Copilot en administraciones públicas e instituciones financieras de EE. UU., Japón y Australia. El origen técnico del colapso no respondió a un ciberataque, sino a un defecto latente de escalabilidad de Windows introducido en julio en los servidores de pasarela de red (gateway). El fallo se desencadenó por la convergencia de operaciones rutinarias que mantenían fuera de línea el 14% de la capacidad, un error de enrutamiento en Teams y el incremento de tráfico matutino en Norteamérica. Al fallar los primeros nodos, los sistemas automáticos redirigieron la carga a servidores con el mismo defecto, inhabilitando más del 80% de la infraestructura de pasarela norteamericana y extendiendo la caída globalmente en dos horas. La resolución exigió reiniciar dos veces los servidores afectados.Memorandos internos filtrados a Reuters revelaron que la gestión de la crisis enfrentó una \"niebla de guerra\" (fog of war) operativa."
+    },
+    {
+      "titulo": "1Password sufre una brecha en sus sistemas internos: roban nombres y correos, pero las bóvedas no se tocaron",
+      "fuente": "1Password (oficial) y The Verge",
+      "fecha": "2026-11-25",
+      "seccion": "Topics",
+      "tema": "Seguridad, 1Password, brecha de datos",
+      "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
+      "resumen": "El 19 de noviembre de 2026, el gestor de contraseñas 1Password detectó un incidente de seguridad tras el compromiso de la cuenta corporativa de GitHub de un empleado. El atacante utilizó esta cuenta para acceder al código fuente en repositorios privados, infiltrarse en el sistema de integración y despliegue continuo (CI/CD) e inyectar código malicioso en los servicios backend con el fin de descargar registros administrativos. La compañía divulgó públicamente los detalles del ataque el 25 de noviembre de 2026.Información exfiltrada durante el ataque El actor malicioso logró descargar datos pertenecientes a un subconjunto de usuarios de la plataforma. Entre los elementos comprometidos se incluyen:Nombres completos y direcciones de correo electrónico asociadas al inicio de sesión.Identificadores de cuenta y usuario, junto con registros de fecha y hora de creación y último acceso.Claves públicas y metadatos internos de arquitectura (como identificadores numéricos de archivos y versiones).Parámetros del protocolo SRP (Secure Remote Password).Tokens de correo contenidos en enlaces para invitaciones de aprovisionamiento (mediante SCIM Bridge o Hosted Provisioning) y solicitudes de recuperación de cuenta.Credenciales internas e infraestructura almacenadas en el sistema CI/CD.Inviolabilidad de las bóvedas y la arquitectura Zero-Knowledge La intrusión no afectó al núcleo de seguridad de los clientes."
+    }
+  ]
+}

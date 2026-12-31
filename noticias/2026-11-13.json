@@ -1,0 +1,69 @@
+{
+  "edicion": "2026-11-13",
+  "post": "https://javicond3-formacion.github.io/noticias_tecnologia/2026-11-13-noticias-tecnologia-semana.html",
+  "noticias": [
+    {
+      "titulo": "Jensen Huang dimite como CEO de Nvidia; Colette Kress, CEO interina",
+      "fuente": "NVIDIA Newsroom y Xataka",
+      "fecha": "2026-11-12",
+      "seccion": "Topics",
+      "tema": "IA, industria, gobernanza, Nvidia",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition",
+      "resumen": null
+    },
+    {
+      "titulo": "Google completa la familia Gemini 4: Carbon (GA) y Hydrogen",
+      "fuente": "Google (blog) y Xataka",
+      "fecha": "2026-11-12",
+      "seccion": "Topics",
+      "tema": "IA, modelos, benchmarks, precios",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-hydrogen/",
+      "resumen": null
+    },
+    {
+      "titulo": "Anthropic estrena suite ofimática: Claude Whiteboards, Sheets y Data",
+      "fuente": "Anthropic (claude.com) y Hipertextual",
+      "fecha": "2026-11-10",
+      "seccion": "Topics",
+      "tema": "IA, productividad, OPI Anthropic",
+      "url": "https://claude.com/resources/articles/sheets-whiteboards-data",
+      "resumen": null
+    },
+    {
+      "titulo": "AlphaProof Code: DeepMind verifica formalmente el protocolo de Signal",
+      "fuente": "Google DeepMind",
+      "fecha": "2026-11-10",
+      "seccion": "Topics",
+      "tema": "IA, seguridad, verificación formal",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "resumen": null
+    },
+    {
+      "titulo": "IBM Nighthawk r3: 520 cúbits programables y sistema multichip de 1.040 cúbits en 2027",
+      "fuente": "IBM Newsroom y Hipertextual",
+      "fecha": "2026-11-11",
+      "seccion": "General",
+      "tema": "Computación cuántica, IBM",
+      "url": "https://newsroom.ibm.com/2026-11-11-ibm-quantum-nighthawk-demonstrates-new-levels-of-speed-and-quality,-with-plans-to-scale-beyond-1,000-qubits-in-2027",
+      "resumen": null
+    },
+    {
+      "titulo": "Caída global de Microsoft 365: Outlook y Teams hasta 18 horas fuera de servicio",
+      "fuente": "Xataka y TechCrunch",
+      "fecha": "2026-11-12",
+      "seccion": "General",
+      "tema": "Cloud, Microsoft, resiliencia",
+      "url": "https://www.xataka.com/aplicaciones/microsoft-365-lleva-12-horas-caido-outlook-teams-resto-suite-funciona-todo-mundo",
+      "resumen": null
+    },
+    {
+      "titulo": "La precarga de GTA VI bate récords históricos de tráfico en internet",
+      "fuente": "Xataka y Virgin Media O2",
+      "fecha": "2026-11-11",
+      "seccion": "General",
+      "tema": "Videojuegos, redes, tráfico",
+      "url": "https://www.xataka.com/videojuegos/hay-videojuego-que-pueda-romper-internet-ese-gta-vi-su-precarga-esta-dejando-picos-record-trafico",
+      "resumen": "La precarga de Grand Theft Auto VI, abierta de forma escalonada el 10 de noviembre con paquetes de hasta 212 GB (unos 190 GB cifrados de base), ha marcado máximos históricos de tráfico una semana antes del lanzamiento oficial del 19 de noviembre. DE-CIX registró en Fráncfort un récord absoluto de 22,30 Tbps a las 20:20 CET del día 10 (+19,06% sobre su marca de enero de 2026) y un techo agregado global de 33,01 Tbps con picos simultáneos en Dallas, Phoenix y Chicago, operando con una utilización de capacidad del 75% o inferior."
+    }
+  ]
+}
