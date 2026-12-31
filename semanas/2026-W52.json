@@ -1,0 +1,162 @@
+{
+  "semana": "2026-W52",
+  "entradas": [
+    {
+      "tipo": "noticia",
+      "edicion": "2026-12-25",
+      "post": "https://javicond3-formacion.github.io/noticias_tecnologia/2026-12-25-noticias-tecnologia-semana.html",
+      "noticias": [
+        {
+          "titulo": "Claude Opus 5.6 y Sonnet 5.6 mejoran en programación sin subir el precio por token",
+          "fuente": "Anthropic y Xataka",
+          "fecha": "2026-12-21",
+          "seccion": "Topics",
+          "tema": "IA, Anthropic, API, evaluación",
+          "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+          "resumen": "Anthropic lanzó los dos modelos el 21 de diciembre. La tarifa de Opus 5.6 sigue en 4 dólares por millón de tokens de entrada y 20 de salida; Sonnet 5.6 cuesta 2 y 10 dólares, respectivamente. Ambos están en los planes de pago de Claude y en su API, y Sonnet 5.6 pasa a ser el modelo por defecto del plan gratuito. La API mantiene el razonamiento activado en ambos; permite ajustar el esfuerzo, pero no desactivarlo."
+        },
+        {
+          "titulo": "OpenAI estrena Voyager y reserva GPT-Ada para un grupo inicial de socios",
+          "fuente": "OpenAI y The AI Report",
+          "fecha": "2026-12-21",
+          "seccion": "Topics",
+          "tema": "IA, OpenAI, hardware, acceso limitado",
+          "url": "https://openai.com/index/voyager/",
+          "resumen": "Voyager da acceso a modelos en desarrollo a un grupo inicial de empresas y centros de investigación. GPT-Ada es el primero: OpenAI prevé que los socios lo usen a través de Codex, su API y plataformas asociadas. Es acceso para participantes del programa, no un lanzamiento general de GPT-Ada."
+        },
+        {
+          "titulo": "Mistral abre la vista previa pública de cuatro modelos Voxtral 3.1",
+          "fuente": "Mistral Docs",
+          "fecha": "2026-12-21",
+          "seccion": "Topics",
+          "tema": "IA, audio, transcripción, API",
+          "url": "https://docs.mistral.ai/resources/release-notes/2026-12-21-voxtral-3-1-audio-family/",
+          "resumen": "La familia está en vista previa pública en la API de Mistral y en AI Studio. Para lotes, Mini Transcribe y Small Transcribe cubren 54 idiomas con diarización y tarifas de 0,0035 y 0,004 dólares por minuto, respectivamente. La API admite archivos de hasta 2 GB para el flujo por lotes; en AI Studio el límite es 1 GB."
+        },
+        {
+          "titulo": "AquaVitis lleva un gemelo digital al riego de viñedos en Canarias",
+          "fuente": "GATE 5.0 / European Cluster Collaboration Platform",
+          "fecha": "2026-12-22",
+          "seccion": "Topics",
+          "tema": "Gemelos digitales, IoT, teledetección, riego",
+          "url": "https://www.clustercollaboration.eu/content/gate-50-projects-aquavitis-digital-twin-make-every-drop-count-canary-islands",
+          "resumen": "Tecnofly Canarias y Bodegas Viñátigo desarrollan un gemelo digital del comportamiento hídrico del viñedo. Combinará datos multiespectrales, térmicos e hiperespectrales de drones con sensores IoT, observación satelital y registros de campo. El objetivo es detectar el estrés hídrico antes y recomendar riego en parcelas con pendientes y microclimas distintos."
+        },
+        {
+          "titulo": "Samsung presenta el Exynos 2700 de 2 nm y diez núcleos",
+          "fuente": "Samsung Semiconductor y Xataka",
+          "fecha": "2026-12-22",
+          "seccion": "General",
+          "tema": "Samsung, semiconductores, 2 nm",
+          "url": "https://semiconductor.samsung.com/processor/mobile-processor/exynos-2700/",
+          "resumen": "El Exynos 2700 usa el proceso de 2 nm de segunda generación de Samsung, con dos núcleos Arm C2-Ultra y ocho C2-Pro, GPU Xclipse 970 y empaquetado con el procesador y la DRAM uno al lado del otro. Samsung anuncia hasta un 19 % más de rendimiento de CPU; es una cifra del fabricante, no una prueba de un teléfono comercial. Xataka lo apunta como candidato para el Galaxy S27, pero la ficha del chip no confirma qué móviles ni qué mercados lo recibirán."
+        },
+        {
+          "titulo": "La siguiente generación de Galileo podrá cambiar sus señales desde órbita",
+          "fuente": "ESA y The Verge",
+          "fecha": "2026-12-21",
+          "seccion": "General",
+          "tema": "ESA, Galileo, navegación satelital",
+          "url": "https://www.esa.int/articles/about-us/directorates/resilience-navigation-and-connectivity/new-brain-for-galileo",
+          "resumen": "La ESA prevé incorporar 16 satélites de segunda generación a Galileo. Sus generadores de señales podrán crear nuevas señales de navegación mediante reprogramación en órbita. Airbus ya ha probado su primer módulo generador y Thales Alenia Space ha ensayado el suyo con un modelo del satélite. La integración completa de los primeros satélites de vuelo está prevista para 2027. Lo anunciado son avances de desarrollo, no una nueva capacidad ya activa para los receptores."
+        },
+        {
+          "titulo": "SpaceX recupera las dos etapas de Starship en el vuelo 16",
+          "fuente": "SpaceX y Spaceflight Now",
+          "fecha": "2026-12-21/22",
+          "seccion": "General",
+          "tema": "SpaceX, Starship, reutilización",
+          "url": "https://www.spacex.com/launches/starship-flight-16/",
+          "resumen": "La torre de Starbase capturó el propulsor Super Heavy V3 el 21 de diciembre y la etapa superior el 22, tras unas 22 horas en el espacio. Durante el vuelo, la nave entró en órbita y desplegó 24 satélites Starlink V3. Spaceflight Now corrobora la doble captura en una sola misión. El hito acredita la recuperación de las dos etapas; no demuestra por sí solo que puedan volver a volar de inmediato."
+        }
+      ]
+    },
+    {
+      "tipo": "paper",
+      "edicion": "2026-12-27",
+      "post": "https://javicond3-formacion.github.io/papers_blog/2026-12-27-papers-ia-ultimo-mes.html",
+      "papers": [
+        {
+          "id": "2612.39766",
+          "titulo": "WebsiteBench: Can AI Agents Rebuild Websites Through Browser Exploration?",
+          "autores": "Yuxuan Zhang, Yiwen Xie, Haoxiang Cao y cols.",
+          "fecha": "2026-12-23",
+          "area": "Benchmarks de agentes web",
+          "votos": 233,
+          "url": "https://arxiv.org/abs/2612.39766",
+          "resumen": "Qué aporta: Mide si un agente puede reconstruir un sitio web completo solo interactuando con él en el navegador, sin acceso a su código. Separa lo que el agente entiende del sitio de lo que es capaz de volver a programar.\n\nCómo lo hace: Cada tarea da 16 horas para explorar un sitio de referencia y construir una réplica local que reproduzca su aspecto y su comportamiento. La corrección se mide con 46.916 pruebas ocultas de respuestas de página, fidelidad visual, interacciones de varios pasos y persistencia del estado tras reiniciar.\n\nResultados: Con ocho modelos de frontera sobre 70 sitios, la tasa global de pruebas superadas va del 7,3 % al 26,1 %. El mejor modelo, Claude Opus 5.5, supera el 71,2 % de las pruebas de páginas sueltas, pero solo el 21,8 % de los flujos interactivos. Los agentes no logran reproducir el 89,7 % de los flujos con estado que sí exploraron.\n\nLimitaciones: Los autores señalan tres modos de fallo: explorar poco el sitio, no traducir lo observado a código que funcione y terminar antes de agotar el tiempo. El estudio usa réplicas locales aisladas, así que no mide la reconstrucción de servicios que dependen de API externas."
+        },
+        {
+          "id": "2612.41291",
+          "titulo": "3DGameAgentBench: Evaluating Coding Agents under Changing Game Requirements",
+          "autores": "Yuanhang Xiao, Weijia Zhang, Qiyi Wang y cols.",
+          "fecha": "2026-12-24",
+          "area": "Benchmarks de agentes de código",
+          "votos": 220,
+          "url": "https://arxiv.org/abs/2612.41291",
+          "resumen": "Qué aporta: Evalúa a los agentes que crean videojuegos 3D en varias conversaciones, cuando los requisitos cambian y también se retiran los anteriores. Comprobar solo la última petición deja pasar funciones rotas.\n\nCómo lo hace: El banco sigue 65 juegos de navegador a lo largo de 529 peticiones de usuario. Para cada versión guardada, el historial decide qué comportamientos probar y qué debe esperar cada prueba; además se reproducen pruebas de versiones anteriores para ver cuándo apareció cada fallo y si los cambios pedidos se mantienen.\n\nResultados: De las 53 compilaciones que superaron todas las pruebas del turno final, 25 (un 47,2 %) fallaron al menos un requisito anterior que seguía vigente. Entre 25 configuraciones de agente, las dos mejores intercambiaron posiciones al añadir esas pruebas previas.\n\nLimitaciones: El propio banco advierte de la sensibilidad a cambios de reglas ambiguos, donde los jueces automáticos pueden necesitar descartar pruebas disputadas. Los juegos se ejecutan en el navegador y el entorno no representa motores industriales ni lógica multijugador en servidor."
+        },
+        {
+          "id": "2612.37536",
+          "titulo": "Learning What to Remember: Dedicated Memory Writers for Long-Term AI Agents",
+          "autores": "Heng You, Jinyi Liu, Haoran Li y cols.",
+          "fecha": "2026-12-22",
+          "area": "Memoria de agentes",
+          "votos": 213,
+          "url": "https://arxiv.org/abs/2612.37536",
+          "resumen": "Qué aporta: Presenta una familia de modelos dedicada a escribir la memoria de agentes de larga duración, en lugar de encargar esa tarea a un modelo general guiado solo por instrucciones. El objetivo es controlar a la vez qué se guarda, cómo se estructura y cuánto ocupa.\n\nCómo lo hace: Los modelos procesan el historial por fragmentos y extraen declaraciones con sujeto y fuente en un formato de cinco campos. Se entrenan con ajuste supervisado y dos fases de aprendizaje por refuerzo que premian la calidad de las respuestas y penalizan la longitud; la segunda fase da más peso a la brevedad.\n\nResultados: La variante Efficient reduce los tokens de memoria un 52,1 % respecto a la variante Quality y baja la puntuación media de preguntas y respuestas 3,13 puntos. En el banco privado de los autores, las dos variantes superan al modelo base y a un sistema de memoria externo, con 75,54 y 71,78 puntos frente a 56,54 y 64,99.\n\nLimitaciones: Los escritores solo añaden memoria: no leen lo ya guardado ni hacen deduplicación, resolución de conflictos o borrado. La evaluación mantiene fijos el recuperador y el juez, así que el rendimiento puede cambiar en sistemas con búsqueda más compleja."
+        },
+        {
+          "id": "2612.34628",
+          "titulo": "Self-Managing Agent Teams Achieve Collective Intelligence",
+          "autores": "Xinglang Zhang, Hang Li, Donglin Bai y cols.",
+          "fecha": "2026-12-21",
+          "area": "Agentes / equipos autoorganizados",
+          "votos": 203,
+          "url": "https://arxiv.org/abs/2612.34628",
+          "resumen": "Qué aporta: Propone equipos de agentes en los que organizar el trabajo es una decisión de todo el equipo y no de un único diseñador u orquestador. En tareas largas, la organización adecuada cambia con el progreso y ningún planificador fijo puede seguirla.\n\nCómo lo hace: Cada miembro puede reclutar compañeros, retirarse, pausar su trabajo o reactivar a otros, y todos pueden publicar, buscar, editar y borrar notas de un panel compartido. Así el equipo reajusta su tamaño y su contexto sin pasar por un coordinador central.\n\nResultados: En ProgramBench, SWE-sweep y Terminal-Bench 4.1 el equipo supera a ejecuciones independientes y a equipos con orquestador o de tamaño fijo sin mayor coste; en ProgramBench supera por 8,9 puntos a equipos de 32 agentes con un 43 % menos de coste. En tres horas, un equipo de hasta 147 agentes activos construyó desde cero un resolutor SMT que superó a los cinco ganadores de SMT-COMP 2026.\n\nLimitaciones: El rendimiento depende de que la especificación del problema sea correcta: los autores citan un caso en el que una especificación defectuosa frenó al equipo. La coordinación se apoya en un panel de notas compartido y en un entorno común, lo que puede limitar su uso en infraestructuras muy distribuidas."
+        },
+        {
+          "id": "2612.41450",
+          "titulo": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+          "autores": "Yuxuan Zhang, Haoxiang Cao, Weicheng Gu y cols.",
+          "fecha": "2026-12-24",
+          "area": "Auto-mejora de agentes",
+          "votos": 181,
+          "url": "https://arxiv.org/abs/2612.41450",
+          "resumen": "Qué aporta: Pregunta si un agente puede mejorar su propio arnés de ejecución, el código que decide cómo usa el modelo el contexto, las herramientas y la realimentación, y si esas mejoras se trasladan a tareas no vistas.\n\nCómo lo hace: En cada ronda el agente analiza sus trayectorias y reescribe su arnés, con los pesos del modelo congelados. La revisión sustituye a la anterior solo si mejora las tareas de entrenamiento. Al final, el arnés resultante se evalúa en tareas reservadas que nunca vio.\n\nResultados: Con siete modelos y 100 tareas en cuatro dominios, todos obtuvieron alguna ganancia media en las tareas reservadas. Claude Opus 5 logró la mayor, +8,33 puntos porcentuales; GPT-5.5 apenas +0,55 y perdió 8,33 puntos en tareas reservadas pese a mejorar en entrenamiento.\n\nLimitaciones: Las mejoras en entrenamiento no garantizan generalización, hay mucha variabilidad entre búsquedas y los autores no pueden aislar del todo la evolución del arnés de una búsqueda no recursiva. El estudio se limita a cinco rondas y a cambios en el código del arnés."
+        },
+        {
+          "id": "2612.23279",
+          "titulo": "AASIST4: A Large-Scale Study of Speech Deepfake Detection across Foundation Models, Data and Benchmarks",
+          "autores": "Kirill Borodin, Maxim Maslov, Vasilii Kudryavtsev y cols.",
+          "fecha": "2026-12-14",
+          "area": "Audio / detección de deepfakes",
+          "votos": 167,
+          "url": "https://arxiv.org/abs/2612.23279",
+          "resumen": "Qué aporta: Presenta un detector de voz sintética pensado para generalizar entre generadores, idiomas y canales, que es justo donde fallan los sistemas que parecen resueltos en su propio banco.\n\nCómo lo hace: Combina un codificador frontal autosupervisado W2V-BERT 2.0 con un backend de grafos AASIST más profundo y lo entrena de extremo a extremo con 26.000 horas de audio de 42 corpus en más de 40 idiomas, con aumento de datos que simula códecs y canales.\n\nResultados: En 15 bancos públicos alcanza una tasa de error igual agrupada del 4,05 %, cuatro veces menor que el mejor detector publicado evaluado en todos ellos (16,3 %), y es el mejor sistema en 16 de 20 conjuntos. Sin aumento de datos, su error agrupado empeora un 59 %.\n\nLimitaciones: Siguen siendo difíciles los ataques filtrados de forma adversaria, la síntesis por selección de unidades y las voces de servicios comerciales. El sistema se evalúa con fragmentos fijos y un umbral global, así que su comportamiento en emisión continua puede requerir umbrales adaptativos."
+        },
+        {
+          "id": "2612.18102",
+          "titulo": "CyberPlayground: A Controllable Benchmark for Repository-Level Agentic Vulnerability Discovery",
+          "autores": "Yiyang Chen, Longfei Chen, Junjie Li y cols.",
+          "fecha": "2026-12-11",
+          "area": "Seguridad / auditoría de código",
+          "votos": 141,
+          "url": "https://arxiv.org/abs/2612.18102",
+          "resumen": "Qué aporta: Propone un banco controlable para evaluar si los agentes encuentran vulnerabilidades en repositorios reales, con vulnerabilidades sintetizadas y verificadas en lugar de fallos ya publicados que el modelo pudo ver durante su entrenamiento.\n\nCómo lo hace: Cada tarea pide auditar un repositorio sin saber dónde están los fallos ni cuántos hay. Las entregas se verifican reejecutando cada prueba de concepto en un entorno aislado, contra la versión vulnerable y contra una versión reparada solo en ese punto, y se registra qué parte del código llegó a explorar el agente.\n\nResultados: Con nueve modelos de frontera sobre 178 tareas y 501 vulnerabilidades, el recuerdo verificado va del 29,9 % al 61,7 %. Un 20,2 % de los objetivos no lo verificó ningún modelo y solo el 14,6 % lo resolvieron los nueve. En repositorios de 300.000 líneas o más, los agentes inspeccionan solo el 3,7 % del código.\n\nLimitaciones: El banco excluye vulnerabilidades que no tenían un verificador limpio y reejecutable, y hay casos límite entre fallo explotable y comportamiento indeseado. Las auditorías se hacen sobre repositorios congelados y sin conectividad, no sobre sistemas en producción."
+        },
+        {
+          "id": "2612.12272",
+          "titulo": "Demystifying Thinking With Images",
+          "autores": "Bingyang Wang, Xinyan Velocity Yu, Yunjie Tian y cols.",
+          "fecha": "2026-12-08",
+          "area": "Multimodal / razonamiento visual",
+          "votos": 127,
+          "url": "https://arxiv.org/abs/2612.12272",
+          "resumen": "Qué aporta: Analiza qué aporta de verdad la técnica de pensar con imágenes, que localiza una región, la recorta y razona sobre el recorte, y concluye que sirve sobre todo para compensar falta de resolución, no como esquema general de razonamiento.\n\nCómo lo hace: Los autores eliminan por separado cada componente en inferencia, durante el ajuste supervisado y durante el aprendizaje por refuerzo, en tres marcos conocidos y trece bancos, y añaden pruebas con la resolución de entrada y la del recorte controladas por separado.\n\nResultados: En bancos generales, responder directamente resulta de media un 1,38 % más preciso que el flujo completo. La ventaja aparece cuando la brecha de resolución crece: al bajar la entrada de 3.840 a 512 píxeles con recortes de 7.680, la ganancia sube del 1,99 % al 13,25 % en uno de los marcos y al 11,70 % en otro.\n\nLimitaciones: Los modelos activan la localización aunque no haga falta y la mayoría de los pasos de localización resultan innecesarios; aplicar superresolución al recorte no mejora y a veces empeora. Las pruebas usan imágenes fijas, así que no cubren vídeo ni navegación visual dinámica."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "semana": "2026-W38",
+  "entradas": [
+    {
+      "tipo": "noticia",
+      "edicion": "2026-09-18",
+      "post": "https://javicond3-formacion.github.io/noticias_tecnologia/2026-09-18-noticias-tecnologia-semana.html",
+      "noticias": [
+        {
+          "titulo": "Microsoft Humanist AI Code of Conduct",
+          "fuente": "Microsoft AI",
+          "fecha": "2026-09-16",
+          "seccion": "Topics",
+          "tema": "IA, seguridad, gobernanza",
+          "url": "https://microsoft.ai/code-of-conduct/",
+          "resumen": "Consulta pública; límites a sistemas autónomos"
+        },
+        {
+          "titulo": "Claude usado para comprometer OpenAI",
+          "fuente": "TechCrunch",
+          "fecha": "2026-09-18",
+          "seccion": "Topics",
+          "tema": "Agentes, ciberseguridad",
+          "url": "https://techcrunch.com/2026/09/18/researchers-used-anthropics-claude-to-hack-into-openai/",
+          "resumen": "Investigación de seguridad y acceso a código interno"
+        },
+        {
+          "titulo": "iOS 27, macOS 27 y Siri AI",
+          "fuente": "Apple",
+          "fecha": "2026-09-14",
+          "seccion": "General",
+          "tema": "Apple, IA personal",
+          "url": "https://www.apple.com/newsroom/2026/09/major-updates-for-apples-software-platforms-are-now-available/",
+          "resumen": "Lanzamiento de plataformas 2026"
+        },
+        {
+          "titulo": "Apple estudia servidores IA con chips Ultra",
+          "fuente": "Ars Technica",
+          "fecha": "2026-09-17",
+          "seccion": "General",
+          "tema": "Apple, servidores, chips IA",
+          "url": "https://arstechnica.com/ai/2026/09/apple-reportedly-building-server-packed-with-m-series-ultra-chips-for-ai/",
+          "resumen": "Regreso potencial al mercado de servidores"
+        },
+        {
+          "titulo": "Huawei Peerium: un millón de procesadores como un sistema",
+          "fuente": "Huawei",
+          "fecha": "2026-09-17",
+          "seccion": "General",
+          "tema": "Chips IA, interconexión, centros de datos",
+          "url": "https://www.huawei.com/en/news/2026/9/new-computing-architecture-peerium",
+          "resumen": "Arquitectura de computación para IA a gran escala"
+        },
+        {
+          "titulo": "Watermarking puede aumentar vulnerabilidad de LLM",
+          "fuente": "Ars Technica",
+          "fecha": "2026-09-16",
+          "seccion": "Topics",
+          "tema": "IA, seguridad, watermarking",
+          "url": "https://arstechnica.com/security/2026/09/ai-text-watermarking-can-make-models-more-vulnerable-to-adversarial-prompts/",
+          "resumen": "Respuestas distintas ante prompts dañinos"
+        },
+        {
+          "titulo": "Distillation: tensión EEUU-China por copia de modelos",
+          "fuente": "Xataka",
+          "fecha": "2026-09-17",
+          "seccion": "Topics",
+          "tema": "IA, geopolítica, distillation",
+          "url": "https://www.xataka.com/robotica-e-ia/china-niega-haber-copiado-modelos-ia-estadounidenses-a-gran-escala-avisa-habra-represalias",
+          "resumen": "Xataka revisado siempre"
+        },
+        {
+          "titulo": "Adopción masiva de IA en China",
+          "fuente": "Xataka",
+          "fecha": "2026-09-16",
+          "seccion": "Topics",
+          "tema": "IA, adopción, geopolítica",
+          "url": "https://www.xataka.com/robotica-e-ia/hay-guerra-que-china-le-esta-ganando-a-eeuu-adopcion-masiva-ia",
+          "resumen": "80% declara uso diario personal"
+        }
+      ]
+    },
+    {
+      "tipo": "paper",
+      "edicion": "2026-09-20",
+      "post": null,
+      "papers": [
+        {
+          "id": "2609.11638",
+          "titulo": "Vidu S2: Real-Time Interactive, Editable, and Spatial Video Generation",
+          "autores": null,
+          "fecha": "2026-09-10",
+          "area": "Multimodalidad / vídeo generativo",
+          "votos": 688,
+          "url": "https://arxiv.org/abs/2609.11638",
+          "resumen": null
+        },
+        {
+          "id": "2609.15818",
+          "titulo": "Atria Dawn: The Dawn of Agentic Superintelligence",
+          "autores": null,
+          "fecha": "2026-09-14",
+          "area": "Agentes / LLMs",
+          "votos": 416,
+          "url": "https://arxiv.org/abs/2609.15818",
+          "resumen": null
+        },
+        {
+          "id": "2609.17488",
+          "titulo": "LimiX-2: A Contextual Mechanism Network Towards General Structured-Data Intelligence",
+          "autores": null,
+          "fecha": "2026-09-15",
+          "area": "Datos estructurados / modelos fundacionales",
+          "votos": 370,
+          "url": "https://arxiv.org/abs/2609.17488",
+          "resumen": null
+        },
+        {
+          "id": "2609.14858",
+          "titulo": "Dream-RSI: Recursive Self-Improvement through Evolving Worlds",
+          "autores": null,
+          "fecha": "2026-09-14",
+          "area": "Agentes / modelos del mundo",
+          "votos": 235,
+          "url": "https://arxiv.org/abs/2609.14858",
+          "resumen": null
+        },
+        {
+          "id": "2609.14973",
+          "titulo": "PhysBrain 1.5: From Vision-Language Models to Physical Foundation Models",
+          "autores": null,
+          "fecha": "2026-09-14",
+          "area": "Multimodalidad / robótica",
+          "votos": 170,
+          "url": "https://arxiv.org/abs/2609.14973",
+          "resumen": null
+        },
+        {
+          "id": "2609.11115",
+          "titulo": "Benchmark Radar: A Living Database and Search Engine for AI Benchmarks and Evaluation",
+          "autores": null,
+          "fecha": "2026-09-10",
+          "area": "Evaluación / open science",
+          "votos": 170,
+          "url": "https://arxiv.org/abs/2609.11115",
+          "resumen": null
+        },
+        {
+          "id": "2609.19969",
+          "titulo": "DeepSeek-V4.1-Flash: Pushing the Limits of KV Cache Compression",
+          "autores": null,
+          "fecha": "2026-09-17",
+          "area": "LLMs / modelos eficientes",
+          "votos": 127,
+          "url": "https://arxiv.org/abs/2609.19969",
+          "resumen": null
+        },
+        {
+          "id": "2609.19134",
+          "titulo": "ScienceIDE: Turning World's Scientific Codebase into Agent Learnable Environments",
+          "autores": null,
+          "fecha": "2026-09-16",
+          "area": "Agentes / open science",
+          "votos": 78,
+          "url": "https://arxiv.org/abs/2609.19134",
+          "resumen": null
+        }
+      ]
+    }
+  ]
+}

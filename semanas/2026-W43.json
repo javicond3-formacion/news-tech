@@ -1,0 +1,162 @@
+{
+  "semana": "2026-W43",
+  "entradas": [
+    {
+      "tipo": "noticia",
+      "edicion": "2026-10-23",
+      "post": "https://javicond3-formacion.github.io/noticias_tecnologia/2026-10-23-noticias-tecnologia-semana.html",
+      "noticias": [
+        {
+          "titulo": "TorchTPU: PyTorch nativo en TPU, sin prometer una migración gratis",
+          "fuente": "Google Cloud y PyTorch",
+          "fecha": "2026-10-20",
+          "seccion": "Topics",
+          "tema": "IA, infraestructura, PyTorch",
+          "url": "https://cloud.google.com/blog/topics/ai-infrastructure/torchtpu-is-now-open-source-run-native-pytorch-on-tpus",
+          "resumen": "Google abrió TorchTPU el 20 de octubre, con documentación técnica ampliada por PyTorch el día 21. El backend C++ registrado como PrivateUse1 incorpora las TPU al dispatcher de PyTorch y prioriza la ejecución eager, en lugar de exigir que todo el programa se adapte a la ejecución diferida de PyTorch/XLA. La colaboración con Meta y las integraciones con Hugging Face, vLLM, SGLang y TorchTitan buscan reducir el coste de mover cargas ya existentes."
+        },
+        {
+          "titulo": "Microsoft sitúa los permisos del agente fuera del modelo",
+          "fuente": "Microsoft Security y Xataka",
+          "fecha": "2026-10-19",
+          "seccion": "Topics",
+          "tema": "IA, seguridad, control de agentes",
+          "url": "https://www.microsoft.com/en-us/security/blog/2026/10/19/agents-are-your-newest-insiders-security-must-move-at-their-speed/",
+          "resumen": "Microsoft anunció una extensión de Project Perception para tratar el riesgo interno de los agentes. La novedad no es la existencia del proyecto, sino incorporar identidad, permisos y respuestas adaptadas al comportamiento de sistemas que pueden actuar sobre datos y herramientas corporativas. La tesis es separar la capacidad del modelo de la autoridad para usarla: el mismo modelo que propone una acción no debe poder cambiar los controles que la autorizan."
+        },
+        {
+          "titulo": "Carbon-X conversa sobre ADN, pero no está validado para decisiones médicas",
+          "fuente": "Hugging Face y WIRED",
+          "fecha": "2026-10-22",
+          "seccion": "Topics",
+          "tema": "IA, genómica, modelos abiertos",
+          "url": "https://huggingface.co/HuggingFaceBio/Carbon-X",
+          "resumen": "Carbon-X combina texto y ADN en un único modelo de 14.800 millones de parámetros derivado de Qwen3-14B. Su tokenizador conserva BPE para lenguaje y agrupa el ADN en bloques de seis bases, sin un encoder genómico separado. El equipo declara 302.000 millones de tokens de entrenamiento intermedio, seguido de ajuste supervisado y aprendizaje por refuerzo. Los pesos se publican bajo Apache 2.0."
+        },
+        {
+          "titulo": "OpenAI llegará a Google Cloud: acuerdo firmado, acceso general pendiente",
+          "fuente": "OpenAI y Google Cloud y Ars Technica",
+          "fecha": "2026-10-21",
+          "seccion": "Topics",
+          "tema": "IA, cloud, distribución",
+          "url": "https://openai.com/index/openai-models-google-cloud/",
+          "resumen": "OpenAI y Google Cloud anunciaron un acuerdo para incorporar modelos de OpenAI y flujos de Codex a Model Garden. Las compras se tramitarán a través de Google Cloud Marketplace y podrán consumir compromisos de gasto de GCP. Para las empresas, el cambio es de distribución, contratación y gobierno de datos: no es el lanzamiento de un modelo nuevo."
+        },
+        {
+          "titulo": "HPE prepara pruebas de IA en la Luna, no un despliegue ya realizado",
+          "fuente": "HPE y MIT Technology Review",
+          "fecha": "2026-10-20",
+          "seccion": "Topics",
+          "tema": "IA, edge, espacio, fiabilidad",
+          "url": "https://www.hpe.com/us/en/newsroom/press-release/2026/10/hpe-spaceborne-computer-to-power-high-performance-computing-and-ai-on-the-moon.html",
+          "resumen": "HPE anunció Spaceborne Computer-4 como carga del rover FLIP de Astrolab para una misión de Griffin-1 dentro de CLPS. El objetivo es finales de 2026; MIT Technology Review recoge noviembre como fecha más temprana posible, no como un compromiso cerrado. El sistema todavía no está ejecutando modelos en la superficie lunar."
+        },
+        {
+          "titulo": "PHP2Shell: actualizar el motor, no confiar solo en el código de la aplicación",
+          "fuente": "PHP y CERT-EU y Microsiervos",
+          "fecha": "2026-10-23",
+          "seccion": "General",
+          "tema": "Ciberseguridad, servidores, PHP",
+          "url": "https://www.php.net/index.php#2026-10-20-1",
+          "resumen": "PHP publicó el 21 de octubre las versiones 8.5.12, 8.4.27, 8.3.36 y 8.2.35 para corregir CVE-2026-109618 y CVE-2026-109619, dos vías de ejecución remota sin autenticación. Una afecta a la limpieza de datos parcialmente inicializados tras errores de memoria; la otra, a estado global que sobrevive a la memoria de una petición. La exposición alcanza instalaciones que sirven peticiones web. Actualizar y reiniciar los workers es la medida central; las mitigaciones parciales no hacen segura una instalación sin parche."
+        },
+        {
+          "titulo": "Gemini personaliza el coche, pero el anuncio excluye España",
+          "fuente": "Google y El Androide Libre",
+          "fecha": "2026-10-20",
+          "seccion": "General",
+          "tema": "IA, movilidad, privacidad",
+          "url": "https://blog.google/products-and-platforms/platforms/android/android-auto-cars-with-google-built-in-gemini-personal-intelligence/",
+          "resumen": "Google anunció Personal Intelligence para Gemini en Android Auto, con llegada a coches con Google integrado en los próximos meses. La función conecta, con permiso, información de Gmail, Calendar, Photos, Maps y otros servicios para responder con contexto. Es distinta de la disponibilidad global del asistente Gemini básico: la nueva personalización empieza para cuentas personales de mayores de 18 años, no Workspace empresarial o educativo, y excluye el EEE, Suiza, Reino Unido y Nigeria. Por tanto, este anuncio no permite presentarla como disponible en España."
+        }
+      ]
+    },
+    {
+      "tipo": "paper",
+      "edicion": "2026-10-25",
+      "post": null,
+      "papers": [
+        {
+          "id": "2610.21114",
+          "titulo": "Spectral-Spatial Interpretation",
+          "autores": null,
+          "fecha": "2026-10-15",
+          "area": "Interpretabilidad / visión multiespectral",
+          "votos": 673,
+          "url": "https://arxiv.org/abs/2610.21114",
+          "resumen": null
+        },
+        {
+          "id": "2610.28402",
+          "titulo": "StreamEval: Evaluating Interactive Streaming Video Generation Models",
+          "autores": null,
+          "fecha": "2026-10-20",
+          "area": "Generación de vídeo / benchmarks",
+          "votos": 502,
+          "url": "https://arxiv.org/abs/2610.28402",
+          "resumen": null
+        },
+        {
+          "id": "2610.20424",
+          "titulo": "BizAgentBench: Unveiling Hidden Challenges in Deploying Long-Horizon Agents for Real-World Business",
+          "autores": null,
+          "fecha": "2026-10-14",
+          "area": "Agentes / benchmarks empresariales",
+          "votos": 495,
+          "url": "https://arxiv.org/abs/2610.20424",
+          "resumen": null
+        },
+        {
+          "id": "2610.22471",
+          "titulo": "Has GPT-6-Astra Achieved Embodied Intelligence?",
+          "autores": null,
+          "fecha": "2026-10-15",
+          "area": "Robótica / evaluación de modelos",
+          "votos": 476,
+          "url": "https://arxiv.org/abs/2610.22471",
+          "resumen": null
+        },
+        {
+          "id": "2610.22276",
+          "titulo": "MJev-Spatial: System One Spatial Intelligence via Native Attention Matching",
+          "autores": null,
+          "fecha": "2026-10-15",
+          "area": "Inteligencia espacial / VLM",
+          "votos": 414,
+          "url": "https://arxiv.org/abs/2610.22276",
+          "resumen": null
+        },
+        {
+          "id": "2610.20571",
+          "titulo": "Any Time, Any Space: A World-State-Centric Framework for Agentic Video Generation",
+          "autores": null,
+          "fecha": "2026-10-14",
+          "area": "Generación de vídeo / agentes",
+          "votos": 368,
+          "url": "https://arxiv.org/abs/2610.20571",
+          "resumen": null
+        },
+        {
+          "id": "2610.18615",
+          "titulo": "VideoJev: System One Model for Video Understanding and Interaction",
+          "autores": null,
+          "fecha": "2026-10-13",
+          "area": "Comprensión de vídeo / MLLM",
+          "votos": 340,
+          "url": "https://arxiv.org/abs/2610.18615",
+          "resumen": null
+        },
+        {
+          "id": "2610.12572",
+          "titulo": "DiffusionART: Efficient, Stable and Scalable Reinforcement of Diffusion Models",
+          "autores": null,
+          "fecha": "2026-10-08",
+          "area": "Difusión / RL",
+          "votos": 327,
+          "url": "https://arxiv.org/abs/2610.12572",
+          "resumen": null
+        }
+      ]
+    }
+  ]
+}

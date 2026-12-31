@@ -1,0 +1,171 @@
+{
+  "semana": "2026-W42",
+  "entradas": [
+    {
+      "tipo": "noticia",
+      "edicion": "2026-10-16",
+      "post": "https://javicond3-formacion.github.io/noticias_tecnologia/2026-10-16-noticias-tecnologia-semana.html",
+      "noticias": [
+        {
+          "titulo": "Gemini 4 Argon: la novedad es el acceso global",
+          "fuente": "Google y Google Developers y Xataka",
+          "fecha": "2026-10-13",
+          "seccion": "Topics",
+          "tema": "IA, agentes, programación",
+          "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-argon/",
+          "resumen": "Google amplió el 13 de octubre el acceso a Gemini 4 Argon, anunciado inicialmente el 30 de septiembre. La novedad semanal es su distribución, no la presentación de un modelo distinto. La API de pago se abre a desarrolladores y empresas; la aplicación Gemini lo incorpora para los planes Pro y Ultra, mientras Antigravity lo ofrece a Ultra. Conviene separar estas superficies: una suscripción no equivale a crédito de API ni a idénticos límites de uso."
+        },
+        {
+          "titulo": "Muse Wonder: API y suscripción no ofrecen el mismo modelo",
+          "fuente": "Meta y TechCrunch",
+          "fecha": "2026-10-12",
+          "seccion": "Topics",
+          "tema": "IA, programación, memoria",
+          "url": "https://dev.meta.ai/resources/blog/build-with-muse-wonder",
+          "resumen": "Meta lanzó Muse Wonder en Muse Code y Meta Model API, a 4 dólares por millón de tokens de entrada y 20 por millón de salida. Muse Wonder Full queda reservado a las suscripciones Power Usage y Maximum Usage de Muse Code, sin acceso por API en este anuncio. Maximum ofrece un límite de uso 80 veces superior al plan Everyday, con reinicios de cinco horas y semanales: no es uso ilimitado."
+        },
+        {
+          "titulo": "Maia 300: el cuello de botella está en mover los datos",
+          "fuente": "Microsoft Azure y Microsoft",
+          "fecha": "2026-10-12",
+          "seccion": "Topics",
+          "tema": "IA, aceleradores, infraestructura",
+          "url": "https://azure.microsoft.com/en-us/blog/deep-dive-into-azure-maia-300-architecture/",
+          "resumen": "Microsoft detalló Maia 300, una arquitectura de inferencia que combina chiplets de cómputo en TSMC N2P con memoria e interconexión diseñadas para reducir el movimiento de datos. Frente a una memoria uniforme, adopta NUMA: colocar los datos cerca del cómputo es parte explícita de la programación. SDLA controla transferencias y jerarquías de memoria, una decisión importante para decodificación, contextos largos y estado de agentes."
+        },
+        {
+          "titulo": "Anthropic abre más que la API a sus evaluadores externos",
+          "fuente": "Anthropic y METR y TechCrunch",
+          "fecha": "2026-10-15",
+          "seccion": "Topics",
+          "tema": "IA, evaluación, seguridad",
+          "url": "https://www.anthropic.com/news/an-update-on-independent-evaluators",
+          "resumen": "Anthropic amplió el acceso de seis investigadores de METR a información y herramientas internas, con condiciones comparables a las del personal de la empresa. El cambio permite investigar riesgos con documentación, herramientas y comunicación interna, en lugar de depender únicamente de respuestas obtenidas por una API. La ventaja es observar mejor el proceso de desarrollo y las limitaciones que una prueba de caja negra puede ocultar."
+        },
+        {
+          "titulo": "IA para teoría científica: progreso medible, alcance limitado",
+          "fuente": "MIT FutureTech y WIRED",
+          "fecha": "2026-10-13",
+          "seccion": "Topics",
+          "tema": "IA, ciencia, evaluación",
+          "url": "https://futuretech.mit.edu/publication/ai-disruption-and-falling-costs-in-theory-research",
+          "resumen": "Un estudio de MIT FutureTech compara modelos publicados entre diciembre de 2024 y abril de 2026 sobre problemas extraídos de 254 artículos recientes de arXiv en siete dominios de matemáticas, física y economía. Los investigadores usan respuestas humanas que no estaban disponibles para los modelos al contestar. El porcentaje de problemas en que el modelo alcanzó la misma conclusión que los autores pasó del 2,8% con o1 al 34,6% con GPT-5.5. Es una mejora en un conjunto concreto, no una medida de toda la investigación científica."
+        },
+        {
+          "titulo": "GPT-Live-1.1 ajusta acentos y señales de búsqueda",
+          "fuente": "OpenAI y Xataka",
+          "fecha": "2026-10-15",
+          "seccion": "General",
+          "tema": "IA, voz, interfaces",
+          "url": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+          "resumen": "OpenAI comenzó a desplegar GPT-Live-1.1 y su variante pequeña Quip en ChatGPT Voice. Las notas oficiales destacan acentos más naturales y nuevas voces, incluido español mexicano, además de opciones en francés, alemán, hindi, japonés y coreano. Las voces disponibles pueden variar según la región y la cuenta."
+        },
+        {
+          "titulo": "Apple renueva el salón: hardware antes que Siri AI para todos",
+          "fuente": "Apple: HomePod y Apple: TV",
+          "fecha": "2026-10-13",
+          "seccion": "General",
+          "tema": "Hogar conectado, hardware, asistentes",
+          "url": "https://www.apple.com/newsroom/2026/10/apple-announces-the-next-generation-of-homepod-mini/",
+          "resumen": "Apple anunció HomePod mini 2 con S10 y Apple TV 4K con A19. El altavoz empieza a llegar a tiendas el 30 de octubre; el nuevo Apple TV, el 13 de noviembre. El conjunto permite una configuración de cuatro altavoces con reconocimiento de posición y calibración de tiempos y niveles. El A19 añade decodificación AV1; las mejoras de CPU y GPU que comunica Apple son comparaciones con su generación anterior."
+        },
+        {
+          "titulo": "Dragon 35 entrega los últimos iROSA: instalarlos es el siguiente paso",
+          "fuente": "NASA y Microsiervos",
+          "fecha": "2026-10-15",
+          "seccion": "General",
+          "tema": "Espacio, energía, investigación",
+          "url": "https://www.nasa.gov/blogs/spacestation/2026/10/15/spacex-dragon-docks-with-science-supplies-and-roll-out-solar-arrays/",
+          "resumen": "La misión de carga Dragon 35 se acopló al puerto superior del módulo Harmony de la Estación Espacial Internacional el 15 de octubre a las 10:27 EDT, según la NASA. Había despegado el día 13 y llevó más de 6.300 libras de alimentos, suministros y equipos, incluidos los últimos paneles solares desenrollables iROSA."
+        }
+      ]
+    },
+    {
+      "tipo": "paper",
+      "edicion": "2026-10-18",
+      "post": null,
+      "papers": [
+        {
+          "id": "2610.21601",
+          "titulo": "Waypoint-OPD: Transferring RL-Induced Policy Shifts via Gated On-Policy Distillation",
+          "autores": null,
+          "fecha": "2026-10-15",
+          "area": "Destilación / aprendizaje por refuerzo",
+          "votos": 667,
+          "url": "https://arxiv.org/abs/2610.21601",
+          "resumen": null
+        },
+        {
+          "id": "2610.18829",
+          "titulo": "OmniCompass: A Holistic Benchmark for Omni-Modal Video Grounding and Understanding",
+          "autores": null,
+          "fecha": "2026-10-13",
+          "area": "Evaluación / vídeo omni-modal",
+          "votos": 577,
+          "url": "https://arxiv.org/abs/2610.18829",
+          "resumen": null
+        },
+        {
+          "id": "2610.18773",
+          "titulo": "Jeva: System One Models from First Principles",
+          "autores": null,
+          "fecha": "2026-10-13",
+          "area": "Arquitectura / toma de decisiones",
+          "votos": 417,
+          "url": "https://arxiv.org/abs/2610.18773",
+          "resumen": null
+        },
+        {
+          "id": "2609.36012",
+          "titulo": "In-Context Learning for Robots: Methods and Applications",
+          "autores": null,
+          "fecha": "2026-09-28",
+          "area": "Robótica / aprendizaje en contexto",
+          "votos": 410,
+          "url": "https://arxiv.org/abs/2609.36012",
+          "resumen": null
+        },
+        {
+          "id": "2609.34309",
+          "titulo": "MaLiang-Harness: A Programmable Path to Image and Video Generation",
+          "autores": null,
+          "fecha": "2026-09-28",
+          "area": "Generación / imagen y vídeo",
+          "votos": 396,
+          "url": "https://arxiv.org/abs/2609.34309",
+          "resumen": null
+        },
+        {
+          "id": "2610.22200",
+          "titulo": "OpenGCUA: Toward a Fully Open Stack for Generalist Computer Use",
+          "autores": null,
+          "fecha": "2026-10-15",
+          "area": "Agentes / uso de ordenador",
+          "votos": 316,
+          "url": "https://arxiv.org/abs/2610.22200",
+          "resumen": null
+        },
+        {
+          "id": "2610.11765",
+          "titulo": "Thinking Inertia: LLMs Keep Thinking When Told Not To",
+          "autores": null,
+          "fecha": "2026-10-08",
+          "area": "Razonamiento / modos sin pensamiento",
+          "votos": 250,
+          "url": "https://arxiv.org/abs/2610.11765",
+          "resumen": null
+        },
+        {
+          "id": "2610.20584",
+          "titulo": "Player-1: Learning to Play from Synthetic Experience",
+          "autores": null,
+          "fecha": "2026-10-14",
+          "area": "Agentes / juegos",
+          "votos": 334,
+          "url": "https://arxiv.org/abs/2610.20584",
+          "resumen": null
+        }
+      ]
+    }
+  ]
+}

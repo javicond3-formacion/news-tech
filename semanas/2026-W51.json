@@ -1,0 +1,162 @@
+{
+  "semana": "2026-W51",
+  "entradas": [
+    {
+      "tipo": "noticia",
+      "edicion": "2026-12-18",
+      "post": "https://javicond3-formacion.github.io/noticias_tecnologia/2026-12-18-noticias-tecnologia-semana.html",
+      "noticias": [
+        {
+          "titulo": "Mistral 5 Nano y Flash llegan con pesos disponibles y licencia propia",
+          "fuente": "Mistral y Xataka",
+          "fecha": "2026-12-17",
+          "seccion": "Topics",
+          "tema": "IA, Mistral, NVIDIA, pesos abiertos",
+          "url": "https://mistral.ai/news/mistral-5/",
+          "resumen": "La firma francesa Mistral AI, en colaboración con NVIDIA y la iniciativa Nemotron Coalition, ha presentado oficialmente la familia de modelos de inteligencia artificial de pesos abiertos Mistral 5, denominados «NemoChonks», integrada por las versiones Mistral 5 Nano y Mistral 5 Flash. Basados en una arquitectura de mezcla de expertos (MoE), la documentación técnica atribuye a Mistral 5 Nano un volumen de 95.000 millones de parámetros totales con 7.000 millones de parámetros activos, mientras que Mistral 5 Flash alcanza los 422.000 millones de parámetros totales y 24.000 millones de parámetros activos. Mistral afirma que Nano puede ejecutarse en una sola GPU NVIDIA de arquitectura Hopper."
+        },
+        {
+          "titulo": "Gemini Agent se estrena para particulares en cuatro países, sin España",
+          "fuente": "Google y Xataka",
+          "fecha": "2026-12-14/15",
+          "seccion": "Topics",
+          "tema": "IA, Google, agentes, disponibilidad",
+          "url": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-agent/",
+          "resumen": "Google anunció el 14 de diciembre el nuevo Gemini Agent de consumo como una pestaña dentro de su aplicación Gemini, separada del agente empresarial de Google Cloud. El despliegue inicial gratuito para usuarios elegibles cubre Estados Unidos, Canadá, Australia y Corea del Sur, sin fecha anunciada para España. Las nuevas funciones de Gemini Live, que Google anuncia en más de 70 idiomas, tienen un despliegue distinto."
+        },
+        {
+          "titulo": "Meta incorpora generación y edición audiovisual a Muse",
+          "fuente": "TechCrunch y El Androide Libre",
+          "fecha": "2026-12-16/17",
+          "seccion": "Topics",
+          "tema": "IA, Meta, vídeo, imagen",
+          "url": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+          "resumen": "Meta inició el 16 de diciembre el despliegue de Muse Video 2 y Muse Image 2 en su asistente Muse y en la API de Meta, según el anuncio de Mark Zuckerberg recogido por ambos medios. Los modelos de Superintelligence Labs permiten generar y editar imágenes y vídeo mediante instrucciones de texto."
+        },
+        {
+          "titulo": "Apple y Micron pactan fabricar memoria para módems 5G en Virginia",
+          "fuente": "Apple y Micron y Ars Technica",
+          "fecha": "2026-12-16/17",
+          "seccion": "Topics",
+          "tema": "Apple, Micron, LPDDR5X, chips",
+          "url": "https://www.apple.com/newsroom/2026/12/micron-and-apple-expand-partnership-with-american-made-memory/",
+          "resumen": "Apple y Micron anunciaron el 16 de diciembre una ampliación de su acuerdo para fabricar en Estados Unidos memoria LPDDR5X para los módems 5G de diseño propio de Apple. Los compromisos financieros directos suman unos 8.500 millones de dólares y contemplan compras de memoria a la planta de Manassas, en Virginia."
+        },
+        {
+          "titulo": "Samsung anuncia hasta 10,8 GB/s de lectura secuencial en su UFS 5.0",
+          "fuente": "Samsung y Xataka",
+          "fecha": "2026-12-15/17",
+          "seccion": "Topics",
+          "tema": "Samsung, UFS 5.0, almacenamiento",
+          "url": "https://news.samsung.com/global/ces-innovation-awards-2027-honoree-ufs-5-0-the-industrys-first-next-generation-storage-solution-optimized-for-on-device-ai",
+          "resumen": "Samsung ha detallado su implementación de almacenamiento flash UFS 5.0 para dispositivos móviles. El fabricante declara hasta 10,8 GB/s de lectura secuencial y 9,5 GB/s de escritura secuencial, más del doble que en su generación UFS 4.1."
+        },
+        {
+          "titulo": "Googlebooks incorpora Apps Lab para aplicaciones de escritorio Linux",
+          "fuente": "The Verge y Android Authority",
+          "fecha": "2026-12-17",
+          "seccion": "Topics",
+          "tema": "Googlebooks, Linux, Debian",
+          "url": "https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab",
+          "resumen": "Google ha estrenado Apps Lab en vista previa para Googlebooks con procesadores Intel y Qualcomm. Android Authority encontró 116 aplicaciones en el catálogo de su equipo de prueba; también señala que hace falta la actualización de diciembre y que las cuentas gestionadas o supervisadas no pueden usarlo por ahora."
+        },
+        {
+          "titulo": "Un fallo en tierra aplaza el lanzamiento del satélite meteorológico MetOp-SG-B1",
+          "fuente": "ESA y Spaceflight Now",
+          "fecha": "2026-12-17/18",
+          "seccion": "Topics",
+          "tema": "ESA, Eumetsat, satélites, meteorología",
+          "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/meteorological-missions/metop-second-generation/watch-live-metop-sg-b1-launch-on-ariane-6",
+          "resumen": "Arianespace aplazó el lanzamiento VA272 de Ariane 6 con el satélite meteorológico MetOp-SG-B1. Estaba previsto para la madrugada del 18 de diciembre en Europa, aún noche del día 17 en Kourou, Guayana Francesa. Spaceflight Now atribuyó el aplazamiento a un problema en los sistemas de tierra. En el aviso de aplazamiento, la ESA no dio una nueva fecha."
+        }
+      ]
+    },
+    {
+      "tipo": "paper",
+      "edicion": "2026-12-20",
+      "post": "https://javicond3-formacion.github.io/papers_blog/2026-12-20-papers-ia-ultimo-mes.html",
+      "papers": [
+        {
+          "id": "2612.22573",
+          "titulo": "360°-JEPA: Latent Prediction Is All You Need",
+          "autores": "Yao Zhang, Shijie Lian, Bin Yu y cols. · Wuhan University, Zhongguancun Academy, DeepCybo y otras",
+          "fecha": "2026-12-14",
+          "area": "Visión panorámica",
+          "votos": 276,
+          "url": "https://arxiv.org/abs/2612.22573",
+          "resumen": "Qué aporta: Adapta codificadores visuales ya entrenados para que sean menos sensibles a la orientación de una imagen de 360°. No cambia su arquitectura ni añade coste de inferencia.\n\nCómo lo hace: Compara lo que el modelo representa en dos vistas giradas de la misma panorámica. Como una rotación pura conserva la dirección física de cada rayo, la vista girada se puede alinear sin conocer la profundidad. El modelo aprende a predecir la representación del mismo rayo, aunque se deforme en la proyección plana.\n\nResultados: En la Tabla 2, la variante 360°-JEPA-P elevó el mIoU en los polos de 19,72 a 46,78 en DINOv3-L. La adaptación mejoró la segmentación bajo rotación en 15 de 16 codificadores probados.\n\nLimitaciones: La correspondencia exacta aprovecha una rotación sin traslación. El resultado no demuestra la misma invariancia cuando la cámara se desplaza y aparecen o se ocultan superficies."
+        },
+        {
+          "id": "2612.18501",
+          "titulo": "OpenPhysics-Bench: Measuring Autonomous AI Research at the Frontier of Physics",
+          "autores": "Yixiong Chen, Yue Ma, Shujia Liang y cols. · Johns Hopkins University, University of California San Diego, Stanford University y otras",
+          "fecha": "2026-12-11",
+          "area": "Evaluación de agentes científicos",
+          "votos": 157,
+          "url": "https://arxiv.org/abs/2612.18501",
+          "resumen": "Qué aporta: Evalúa si un agente de IA puede avanzar sobre un problema de física abierto, donde no hay una respuesta óptima conocida de antemano.\n\nCómo lo hace: Cada tarea fija un resultado de referencia a partir de la literatura o de un cálculo comprobado. Un verificador evalúa si la propuesta lo mejora; expertos revisan las tareas y los resultados. El criterio es el avance que se puede comprobar, no lo convincente que suena la explicación.\n\nResultados: En 1.200 ejecuciones de 20 configuraciones, con un presupuesto de seis horas por tarea, al menos un agente superó la referencia en 30 de los 41 problemas abiertos. Entre los ejemplos figura una demostración de existencia de órbitas periódicas de tres cuerpos.\n\nLimitaciones: Los agentes avanzaron más a menudo mediante demostraciones y cálculos certificados que mediante construcciones nuevas u optimización. La prueba no evalúa que el agente formule sus propios problemas ni que haga física experimental."
+        },
+        {
+          "id": "2612.16318",
+          "titulo": "LingSante-3.1-flash: Pushing the Frontier of Medical Intelligence",
+          "autores": "LingSante Team",
+          "fecha": "2026-12-10",
+          "area": "IA médica",
+          "votos": 113,
+          "url": "https://arxiv.org/abs/2612.16318",
+          "resumen": "Qué aporta: Presenta un modelo de pesos abiertos para razonar con evidencia clínica y completar tareas médicas simuladas, sin abandonar capacidades generales.\n\nCómo lo hace: Entrena primero con texto general y médico, incorpora después casos, rutas de diagnóstico e interacciones con herramientas y ajusta al final con tareas verificables. Integra capacidades de varios modelos especializados mediante destilación.\n\nResultados: La Tabla 1 da 65,72 puntos en HealthBench Professional y 57,27 en MedXpertQA-Text. En el segundo benchmark varios modelos de comparación obtuvieron mejores puntuaciones.\n\nLimitaciones: Los autores señalan que sus pruebas no cubren bien la continuidad entre consultas ni todos los fallos al actuar en sistemas clínicos. Las puntuaciones no demuestran seguridad o utilidad clínica en pacientes."
+        },
+        {
+          "id": "2612.20313",
+          "titulo": "NexTron: Next-Generation Training Engine for Frontier Models",
+          "autores": "Eric Zhengqing Yuan, Jiahao Nick Li y Evelyn Qin Zhang · Physion Labs",
+          "fecha": "2026-12-12",
+          "area": "Infraestructura de entrenamiento",
+          "votos": 108,
+          "url": "https://arxiv.org/abs/2612.20313",
+          "resumen": "Qué aporta: Propone un motor que permite entrenar modelos grandes sin que todos sus estados persistentes tengan que caber en la memoria rápida de la GPU.\n\nCómo lo hace: Guarda los estados persistentes en RAM del servidor. La GPU conserva el conjunto de datos que necesita para el cálculo actual. El motor solapa las transferencias y la actualización de estados con el cómputo para reducir esperas.\n\nResultados: El informe registra un 54,9 % de utilización de FLOPs del modelo con BF16 al entrenar Qwen3.5-9B en ocho H100. En una prueba distinta, un modelo MoE de 35.000 millones de parámetros (4.000 millones activos) alcanzó el 97,5 % del rendimiento de escalado lineal con 224 H100.\n\nLimitaciones: Las cifras corresponden a los modelos, hardware y configuraciones del informe. Mover estados a RAM no elimina el coste de transferirlos; no se debe extrapolar el mejor caso a cualquier servidor o carga."
+        },
+        {
+          "id": "2612.11568",
+          "titulo": "What Matters Right Now? Unpacking Attention Misalignment in Multi-Turn Human-AI Interaction",
+          "autores": "Yang Liu, Bo Wang, Enxi Wang y cols. · Fudan University y Shanghai Innovation Institute",
+          "fecha": "2026-12-07",
+          "area": "Interacción humano-IA",
+          "votos": 107,
+          "url": "https://arxiv.org/abs/2612.11568",
+          "resumen": "Qué aporta: Define una prueba para medir si un asistente puede anticipar qué parte de la respuesta le importa al usuario en ese turno, aunque toda la respuesta sea pertinente al tema.\n\nCómo lo hace: Los autores usan el mensaje siguiente del usuario para localizar la parte de la respuesta a la que presta atención y comparan qué pasa cuando esa parte aparece antes, sin cambiar la redacción.\n\nResultados: El conjunto contiene 40.375 turnos. En la Tabla 1, el mejor de ocho modelos acertó con su primera predicción en el 43,71 % de los turnos de prueba. En experimentos controlados, adelantar un foco bien identificado redujo turnos y ayudó a recuperar la finalización.\n\nLimitaciones: La respuesta siguiente es una señal indirecta de atención, no una lectura de lo que el usuario realmente vio. El conjunto se centra sobre todo en programación y excluye turnos sin referencias textuales claras."
+        },
+        {
+          "id": "2612.22396",
+          "titulo": "HiDream Video: Advancing Physical and Causal Intelligence from Native Generation to Agentic, Programmable, and Interactive Worlds",
+          "autores": "HiDream.ai · HiDream.ai",
+          "fecha": "2026-12-14",
+          "area": "Vídeo generativo y modelos de mundo",
+          "votos": 106,
+          "url": "https://arxiv.org/abs/2612.22396",
+          "resumen": "Qué aporta: Presenta dos vías para mejorar la coherencia física y causal en vídeo: aprender la secuencia de eventos en una misma generación o mantener un estado del mundo que responde a intervenciones sucesivas.\n\nCómo lo hace: HiDream-O1-Video coordina texto, vídeo y sonido dentro del clip. HiDream-A1 separa la evolución del entorno de su renderizado y usa la identidad de cada objeto para mantener la continuidad visual.\n\nResultados: HiDream-O1-Video obtuvo 89,74 puntos de puntuación total en VBench. En API World Bench, que abarca 38 familias de tareas y 1.064 episodios, HiDream-A1 logró 82,7 puntos frente a 62,4 de HiDream-O1-Video.\n\nLimitaciones: Incluso con un estado explícito del mundo, planificar en varios pasos y mantener la coherencia entre puntos de vista fueron las categorías más débiles de HiDream-A1 en API World Bench. VBench mide otra cosa; su puntuación no valida la física de la simulación."
+        },
+        {
+          "id": "2612.17172",
+          "titulo": "PyRUA-Coder 1.0: Towards a Real-Time Open-World Robot-Use Agent",
+          "autores": "Ruiyang Si, Guodong Lv, Jiayu Huang y cols. · DAGroup, Peking University, NVIDIA y otras",
+          "fecha": "2026-12-10",
+          "area": "Robótica y transferencia de simulación",
+          "votos": 101,
+          "url": "https://arxiv.org/abs/2612.17172",
+          "resumen": "Qué aporta: Presenta un agente de 27.000 millones de parámetros entrenado en simulación para trasladar tareas de manipulación a robots que no vio durante el entrenamiento.\n\nCómo lo hace: El agente expresa acciones como código y añade anotaciones breves para conservar el contexto que el código no recoge, en lugar de generar una cadena de razonamiento separada. Esto reduce los tokens necesarios por episodio.\n\nResultados: Alcanzó un 57,1 % de éxito en RoboTwin 2.0; es 3,8 veces el resultado del mejor modelo de acción visual o de mundo de la comparación. Los autores también muestran ejecución en un robot físico de dos brazos, sin ejemplos de entrenamiento en ese robot.\n\nLimitaciones: El rendimiento baja frente a modelos de frontera en tareas bimanuales largas o con detalles físicos difíciles. La fiabilidad ante objetivos ambiguos depende de lo explícita que sea la instrucción; la demostración física no prueba generalización a toda tarea."
+        },
+        {
+          "id": "2612.06322",
+          "titulo": "Agentic Geometric Perception",
+          "autores": "Seokju Cho, Chan Hee Song, Abhishek Badki y cols. · NVIDIA, University of Michigan, Purdue University y KAIST",
+          "fecha": "2026-12-03",
+          "area": "Percepción geométrica 3D",
+          "votos": 99,
+          "url": "https://arxiv.org/abs/2612.06322",
+          "resumen": "Qué aporta: Cambia una cadena fija de percepción 3D por una que se adapta a cada captura. El mismo enfoque cubre tareas como estimar la pose de una cámara, seguir puntos y sintetizar vistas.\n\nCómo lo hace: Un agente combina herramientas existentes de visión según las imágenes o el vídeo. Si una estimación parece inconsistente, puede reevaluarla con otra señal, en vez de limitarse a aceptar la primera salida.\n\nResultados: En 12 tareas, la variante probada superó el método de referencia más fuerte en 15 de 16 configuraciones. Por ejemplo, en el flujo óptico de LayeredFlow bajó el error de punto final de 12,77 a 2,21 píxeles frente a WAFT. No necesitó entrenamiento específico para esas tareas.\n\nLimitaciones: Buscar y comprobar una cadena distinta para cada caso cuesta más que ejecutar una sola. Si la escena no da señales para comprobar una hipótesis, la capacidad de corregir errores es limitada."
+        }
+      ]
+    }
+  ]
+}
