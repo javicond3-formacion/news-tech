@@ -238,7 +238,7 @@ function tocPages(articles,issue,articleStarts,tocCount){
 }
 function layoutArticle(a,issue,basePage,compact=false,firstLimit=BOTTOM){
  const pages=[];let p,y,firstEnd=0;const limit=()=>pages.length===1?firstLimit:BOTTOM;const t=theme(a),sz=compact?TYPE.bodyCompact:TYPE.body,ld=compact?18:20.8,leadSz=compact?15:17,leadLd=compact?19:22;
- function next(first=false){if(pages.length===1)firstEnd=y;p=new Page();mast(p,issue,basePage+pages.length+1,a.basePalette||DEF);pages.push(p);y=61;if(first)y=header(p,a,M,y,CW,compact);else y=p.para(a.title+' (continuación)',M,y,CW,'T',compact?23:25,compact?27:29,t.ink)+13}
+ function next(first=false){if(pages.length===1)firstEnd=y;p=new Page();mast(p,issue,basePage+pages.length+1,a.basePalette||DEF);pages.push(p);y=61;if(first)y=header(p,a,M,y,CW,compact);else y=p.para(a.title,M,y,CW,'T',compact?23:25,compact?27:29,t.ink)+13}
  next(true);
  function paragraph(text,f,size,lineHeight,color=t.ink,after=7){
   for(let ln of lines(text,f,size,CW)){if(y+lineHeight>limit())next();p.text(ln,M,y,f,size,color);y+=lineHeight}y+=after;
