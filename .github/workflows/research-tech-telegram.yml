@@ -10,6 +10,12 @@ on:
         description: 'Semana de la revista (ej. 2026-W51)'
         required: true
         type: string
+      format:
+        description: 'Formato de entrega'
+        type: choice
+        options: [both, pdf, epub]
+        default: both
+        required: true
 permissions:
   contents: read
 jobs:
@@ -43,7 +49,7 @@ jobs:
         run: |
           python -m pip install playwright==1.62.0
           python -m playwright install --with-deps chromium
-      - name: Generar PDF completo y enviarlo
+      - name: Generar las revistas y enviarlas
         if: steps.config.outputs.enabled == 'true'
         env:
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
@@ -51,4 +57,5 @@ jobs:
           BEFORE_SHA: ${{ github.event.before }}
           AFTER_SHA: ${{ github.sha }}
           ISSUE_WEEK: ${{ inputs.week }}
+          ISSUE_FORMAT: ${{ inputs.format }}
         run: python scripts/send_magazine_telegram.py

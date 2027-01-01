@@ -425,3 +425,6 @@ Promise.all(Array.from({length:Math.min(4,entries.length)},worker)).then(()=>{
  }
 });
 })();
+
+/* Load the optional EPUB 3 exporter on all archive and issue pages. */
+(()=>{if(typeof document==='undefined'||!document.currentScript?.src)return;const s=document.createElement('script');s.src=new URL('issue-epub.js',document.currentScript.src).href;s.defer=true;document.head.appendChild(s)})();
