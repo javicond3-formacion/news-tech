@@ -1,4 +1,4 @@
-"""Generate complete issue PDF and EPUB with the web reader and send them to a private Telegram chat."""
+"""Generate the complete online issue PDF and send it with its link to a private Telegram chat."""
 import contextlib
 import functools
 import http.server
@@ -12,8 +12,6 @@ import threading
 import urllib.error
 import urllib.request
 import uuid
-import zipfile
-import xml.etree.ElementTree as ET
 
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
@@ -80,49 +78,32 @@ def local_site():
         server.server_close()
         thread.join()
 
-def generate_issue(browser, base_url, week, outdir, fmt):
-    path = outdir / f"Research_Tech_{week}.{fmt}"
+def generate_issue(browser, base_url, week, outdir):
+    path = outdir / f"Research_Tech_{week}_online.pdf"
     page = browser.new_page(accept_downloads=True)
     try:
         page.goto(f"{base_url}/{week}/index.html", wait_until="networkidle")
-        button = page.locator(f"[data-download-issue-{fmt}]").first
+        button = page.locator("[data-download-issue-pdf]").first
         button.wait_for(state="visible", timeout=30000)
         with page.expect_download(timeout=150000) as download_info:
             button.click()
         download_info.value.save_as(path)
-        if fmt == "pdf":
-            with path.open("rb") as f:
-                if f.read(5) != b"%PDF-":
-                    raise SystemExit(f"El archivo generado para {week} no es un PDF válido.")
-        elif fmt == "epub":
-            try:
-                with zipfile.ZipFile(path) as book:
-                    first = book.infolist()[0]
-                    if (first.filename != "mimetype" or first.compress_type != zipfile.ZIP_STORED
-                            or book.read("mimetype") != b"application/epub+zip" or book.testzip() is not None):
-                        raise ValueError("EPUB no válido")
-                    opf = ET.fromstring(book.read("OEBPS/content.opf"))
-                    ns = {"p": "http://www.idpf.org/2007/opf"}
-                    spine = opf.findall(".//p:itemref", ns)
-                    if len(spine) < 4:
-                        raise ValueError("Edición sin artículos")
-                    for name in book.namelist():
-                        if name.endswith((".xhtml", ".opf", ".ncx", ".xml")):
-                            ET.fromstring(book.read(name))
-            except (ValueError, KeyError, zipfile.BadZipFile, ET.ParseError) as error:
-                raise SystemExit(f"El EPUB generado para {week} no es válido.") from error
+        with path.open("rb") as f:
+            if f.read(5) != b"%PDF-":
+                raise SystemExit(f"El archivo generado para {week} no es un PDF válido.")
         if path.stat().st_size > 50_000_000:
-            raise SystemExit(f"El {fmt.upper()} de {week} supera el límite de Telegram.")
+            raise SystemExit(f"El PDF de {week} supera el límite de Telegram.")
         return path
     finally:
         page.close()
 
 def send_document(token, chat_id, week, path):
     boundary = uuid.uuid4().hex
-    fmt = path.suffix[1:].upper()
-    media_type = "application/epub+zip" if fmt == "EPUB" else "application/pdf"
+    if path.suffix.lower() != ".pdf":
+        raise SystemExit("Telegram solo admite el PDF online de la revista.")
+    media_type = "application/pdf"
     chunks = []
-    for key, value in [("chat_id", chat_id), ("caption", f"Research & Tech · {week} · {fmt}\n\nRevista: https://javicond3-formacion.github.io/news-tech/{week}/\nArchivo de ediciones: https://javicond3-formacion.github.io/news-tech/")]:
+    for key, value in [("chat_id", chat_id), ("caption", f"Research & Tech · {week} · PDF online\n\nRevista: https://javicond3-formacion.github.io/news-tech/{week}/")]:
         chunks.append(f'--{boundary}\r\nContent-Disposition: form-data; name="{key}"\r\n\r\n{value}\r\n'.encode())
     chunks.append(f'--{boundary}\r\nContent-Disposition: form-data; name="document"; filename="{path.name}"\r\nContent-Type: {media_type}\r\n\r\n'.encode())
     chunks += [path.read_bytes(), f"\r\n--{boundary}--\r\n".encode()]
@@ -141,7 +122,7 @@ def send_document(token, chat_id, week, path):
         raise SystemExit(f"No se pudo confirmar el envío de {week}. Comprueba Telegram antes de repetirlo.") from None
     if not result.get("ok"):
         raise SystemExit(f"Telegram no confirmó el envío de {week}.")
-    print(f"Telegram: {fmt} enviado correctamente para {week}.")
+    print(f"Telegram: PDF enviado correctamente para {week}.")
 
 def main():
     weeks = select_weeks()
@@ -152,18 +133,13 @@ def main():
     chat_id = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
     if not re.fullmatch(r"\d+:[A-Za-z0-9_-]+", token) or not re.fullmatch(r"\d+", chat_id):
         raise SystemExit("Faltan credenciales válidas para un chat privado.")
-    chosen = os.environ.get("ISSUE_FORMAT", "").strip().lower() or "both"
-    if chosen not in {"both", "pdf", "epub"}:
-        raise SystemExit("Formato no válido: both, pdf o epub.")
-    formats = ["pdf", "epub"] if chosen == "both" else [chosen]
     from playwright.sync_api import sync_playwright
     with tempfile.TemporaryDirectory() as temp, local_site() as base_url, sync_playwright() as p:
         browser = p.chromium.launch(headless=True)
         try:
             for week in weeks:
-                files = [generate_issue(browser, base_url, week, Path(temp), fmt) for fmt in formats]
-                for path in files:
-                    send_document(token, chat_id, week, path)
+                path = generate_issue(browser, base_url, week, Path(temp))
+                send_document(token, chat_id, week, path)
         finally:
             browser.close()
 
