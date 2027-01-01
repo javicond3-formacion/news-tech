@@ -19,6 +19,19 @@ ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 WEEK = re.compile(r"20\d{2}-W(?:0[1-9]|[1-4]\d|5[0-3])")
 
+def only_exporter_revision(before, after, path):
+    """Do not resend older issues for a cache-busting-only HTML edit."""
+    if not path.endswith(".html"):
+        return False
+    try:
+        old = subprocess.check_output(["git", "show", f"{before}:{path}"], cwd=ROOT, stderr=subprocess.DEVNULL)
+        new = subprocess.check_output(["git", "show", f"{after}:{path}"], cwd=ROOT, stderr=subprocess.DEVNULL)
+    except subprocess.CalledProcessError:
+        return False
+    def normalize(data):
+        return re.sub(rb'(issue-pdf\.js)\?v=[A-Za-z0-9._-]+(?=["\'])', rb'\1', data)
+    return old != new and normalize(old) == normalize(new)
+
 def select_weeks():
     manual = os.environ.get("ISSUE_WEEK", "").strip()
     if manual:
@@ -36,7 +49,8 @@ def select_weeks():
     for path in changes:
         parts = path.split("/")
         if len(parts) > 2 and WEEK.fullmatch(parts[1]) and (DOCS / parts[1] / "index.html").is_file():
-            weeks.add(parts[1])
+            if not only_exporter_revision(before, after, path):
+                weeks.add(parts[1])
     return sorted(weeks)
 
 class QuietHandler(http.server.SimpleHTTPRequestHandler):

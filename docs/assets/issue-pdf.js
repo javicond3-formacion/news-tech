@@ -636,6 +636,6 @@ Promise.all(Array.from({length:Math.min(4,entries.length)},worker)).then(()=>{
 });
 })();
 
-/* Load the optional EPUB 3 exporter on all archive and issue pages. */
-(()=>{if(typeof document==='undefined'||!document.currentScript?.src)return;const s=document.createElement('script');s.src=new URL('issue-epub.js',document.currentScript.src).href;s.defer=true;document.head.appendChild(s)})();
+/* Load the shared EPUB exporter and the web cover/archive view. Version both URLs with the parent script to avoid stale cached downloads. */
+(()=>{if(typeof document==='undefined'||!document.currentScript?.src)return;const parent=new URL(document.currentScript.src);for(const file of ['issue-epub.js','issue-web.js']){const s=document.createElement('script'),u=new URL(file,parent);u.searchParams.set('v',parent.searchParams.get('v')||'20270101-r4');s.src=u.href;s.defer=true;document.head.appendChild(s)}})();
 
