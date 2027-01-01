@@ -45,6 +45,16 @@ def select_weeks():
     changes = subprocess.check_output(
         ["git", "diff", "--name-only", before, after, "--", "docs"], cwd=ROOT, text=True
     ).splitlines()
+    # Explicit, single-commit editorial corrections to existing editions can opt out
+    # of duplicate Telegram deliveries. Manual dispatch and newly created issues
+    # are never suppressed by this marker.
+    rev_count = subprocess.check_output(["git", "rev-list", "--count", f"{before}..{after}"], cwd=ROOT, text=True).strip()
+    message = subprocess.check_output(["git", "log", "-1", "--format=%B", after], cwd=ROOT, text=True)
+    if rev_count == "1" and re.search(r"^Telegram-Delivery: skip-editorial$", message, re.M):
+        changed_weeks = {p.split("/")[1] for p in changes if len(p.split("/")) > 2 and WEEK.fullmatch(p.split("/")[1])}
+        if all(subprocess.run(["git", "cat-file", "-e", f"{before}:docs/{week}/index.html"], cwd=ROOT, capture_output=True).returncode == 0 for week in changed_weeks):
+            print("Corrección editorial de ediciones existentes: no se reenvía Telegram.")
+            return []
     weeks = set()
     for path in changes:
         parts = path.split("/")

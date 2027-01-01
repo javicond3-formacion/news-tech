@@ -27,7 +27,7 @@ SOFTWARE.
 const CP={"32":32,"33":33,"34":34,"35":35,"36":36,"37":37,"38":38,"39":39,"40":40,"41":41,"42":42,"43":43,"44":44,"45":45,"46":46,"47":47,"48":48,"49":49,"50":50,"51":51,"52":52,"53":53,"54":54,"55":55,"56":56,"57":57,"58":58,"59":59,"60":60,"61":61,"62":62,"63":63,"64":64,"65":65,"66":66,"67":67,"68":68,"69":69,"70":70,"71":71,"72":72,"73":73,"74":74,"75":75,"76":76,"77":77,"78":78,"79":79,"80":80,"81":81,"82":82,"83":83,"84":84,"85":85,"86":86,"87":87,"88":88,"89":89,"90":90,"91":91,"92":92,"93":93,"94":94,"95":95,"96":96,"97":97,"98":98,"99":99,"100":100,"101":101,"102":102,"103":103,"104":104,"105":105,"106":106,"107":107,"108":108,"109":109,"110":110,"111":111,"112":112,"113":113,"114":114,"115":115,"116":116,"117":117,"118":118,"119":119,"120":120,"121":121,"122":122,"123":123,"124":124,"125":125,"126":126,"160":160,"161":161,"162":162,"163":163,"164":164,"165":165,"166":166,"167":167,"168":168,"169":169,"170":170,"171":171,"172":172,"173":173,"174":174,"175":175,"176":176,"177":177,"178":178,"179":179,"180":180,"181":181,"182":182,"183":183,"184":184,"185":185,"186":186,"187":187,"188":188,"189":189,"190":190,"191":191,"192":192,"193":193,"194":194,"195":195,"196":196,"197":197,"198":198,"199":199,"200":200,"201":201,"202":202,"203":203,"204":204,"205":205,"206":206,"207":207,"208":208,"209":209,"210":210,"211":211,"212":212,"213":213,"214":214,"215":215,"216":216,"217":217,"218":218,"219":219,"220":220,"221":221,"222":222,"223":223,"224":224,"225":225,"226":226,"227":227,"228":228,"229":229,"230":230,"231":231,"232":232,"233":233,"234":234,"235":235,"236":236,"237":237,"238":238,"239":239,"240":240,"241":241,"242":242,"243":243,"244":244,"245":245,"246":246,"247":247,"248":248,"249":249,"250":250,"251":251,"252":252,"253":253,"254":254,"255":255,"338":140,"339":156,"352":138,"353":154,"376":159,"381":142,"382":158,"402":131,"8211":150,"8212":151,"8216":145,"8217":146,"8218":130,"8220":147,"8221":148,"8222":132,"8224":134,"8225":135,"8226":149,"8230":133,"8240":137,"8249":139,"8250":155,"8364":128,"8482":153}, WIDTHS={"R":[500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,278,278,355,556,556,889,667,191,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,278,278,584,584,584,556,1015,667,667,722,722,667,611,778,722,278,500,667,556,833,722,778,667,778,722,667,611,722,667,944,667,667,611,278,278,278,469,556,333,556,556,500,556,556,278,556,556,222,222,500,222,833,556,556,556,556,333,500,278,556,500,722,500,500,500,334,260,334,584,500,556,500,222,556,333,1000,556,556,500,1000,667,333,1000,500,611,500,500,222,222,333,333,350,556,1000,500,1000,500,333,944,500,500,500,278,333,556,556,556,556,260,556,333,737,370,556,584,333,737,333,400,584,333,333,333,556,537,278,333,333,365,556,834,834,834,611,667,667,667,667,667,667,1000,722,667,667,667,667,278,278,278,278,722,722,778,778,778,778,778,584,778,722,722,722,722,667,667,611,556,556,556,556,556,556,889,500,556,556,556,556,278,278,278,278,556,556,556,556,556,556,556,584,611,556,556,556,556,500,556,500],"B":[500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,278,333,474,556,556,889,722,238,333,333,389,584,278,333,278,278,556,556,556,556,556,556,556,556,556,556,333,333,584,584,584,611,975,722,722,722,722,667,611,778,722,278,556,722,611,833,722,778,667,778,722,667,611,722,667,944,667,667,611,333,278,333,584,556,333,556,611,556,611,556,333,611,611,278,278,556,278,889,611,611,611,611,389,556,333,611,556,778,556,556,500,389,280,389,584,500,556,500,278,556,500,1000,556,556,500,1000,667,333,1000,500,611,500,500,278,278,500,500,350,556,1000,500,1000,556,333,944,500,500,556,278,333,556,556,556,556,280,556,333,737,370,556,584,333,737,333,400,584,333,333,333,611,556,278,333,333,365,556,834,834,834,611,722,722,722,722,722,722,1000,722,667,667,667,667,278,278,278,278,722,722,778,778,778,778,778,584,778,722,722,722,722,667,667,611,556,556,556,556,556,556,889,556,556,556,556,556,278,278,278,278,611,611,611,611,611,611,611,584,611,611,611,611,611,556,611,556],"T":[500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,250,333,555,500,500,1000,833,278,333,333,500,570,250,333,250,278,500,500,500,500,500,500,500,500,500,500,333,333,570,570,570,500,930,722,667,722,722,667,611,778,778,389,500,778,667,944,722,778,611,778,722,556,667,722,722,1000,722,722,667,333,278,333,581,500,333,500,556,444,556,444,333,500,556,278,333,556,278,833,556,500,556,556,444,389,333,556,500,722,500,500,444,394,220,394,520,500,500,500,333,500,500,1000,500,500,500,1000,556,333,1000,500,667,500,500,333,333,500,500,350,500,1000,500,1000,389,333,722,500,444,500,250,333,500,500,500,500,220,500,333,747,300,500,570,333,747,333,400,570,300,300,333,556,540,250,333,300,330,500,750,750,750,500,722,722,722,722,722,722,1000,722,667,667,667,667,389,389,389,389,722,722,778,778,778,778,778,570,778,722,722,722,722,722,611,556,500,500,500,500,500,500,722,444,444,444,444,444,278,278,278,278,500,556,500,500,500,500,500,570,500,556,556,556,556,500,556,500],"I":[500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,500,250,333,420,500,500,833,778,214,333,333,500,675,250,333,250,278,500,500,500,500,500,500,500,500,500,500,333,333,675,675,675,500,920,611,611,667,722,611,611,722,722,333,444,667,556,833,667,722,611,722,611,500,556,722,611,833,611,556,556,389,278,389,422,500,333,500,500,444,500,444,278,500,500,278,278,444,278,722,500,500,500,500,389,389,278,500,444,667,444,444,389,400,275,400,541,500,500,500,333,500,556,889,500,500,500,1000,500,333,944,500,556,500,500,333,333,556,556,350,500,889,500,980,389,333,667,500,389,444,250,389,500,500,500,500,275,500,333,760,276,500,675,333,760,333,400,675,300,300,333,500,523,250,333,300,310,500,750,750,750,500,611,611,611,611,611,611,889,667,611,611,611,611,333,333,333,333,722,667,722,722,722,722,722,675,722,722,722,722,722,556,611,500,500,500,500,500,500,500,667,444,444,444,444,444,278,278,278,278,500,500,500,500,500,500,500,675,500,500,500,500,500,444,500,444]};
 const W=595.28,H=841.89;
 const DEF={ink:'#17253b',paper:'#f5f3ef',muted:'#596473',line:'#cdd4df',accent:'#315db3',tint:'#e9effb',mid:'#94abd7'};
-const FONTS={R:'Helvetica',B:'Helvetica-Bold',T:'Times-Bold',I:'Times-Italic'};
+const FONTS={R:'Helvetica',B:'Helvetica-Bold',T:'Times-Bold',I:'Times-Italic',O:'Helvetica-Oblique',BO:'Helvetica-BoldOblique'};WIDTHS.O=WIDTHS.R;WIDTHS.BO=WIDTHS.B;
 const themes={
  models:['#315DB3','#E9EFFB','#94abd7'],systems:['#B64F3E','#F9E8E3','#d9a39b'],
  perception:['#7854A7','#F1E9F9','#b9a6d1'],infrastructure:['#007E93','#E0F1F4','#7abcc7']
@@ -35,14 +35,28 @@ const themes={
 const enc=new TextEncoder(), ascii=s=>enc.encode(s);
 const n=v=>String(Math.round(v*1000)/1000);
 function norm(s){return String(s??'').replace(/\s+/g,' ').trim().normalize('NFC').replace(/[\u2010\u2011]/g,'-').replace(/\u2212/g,'−').replace(/−/g,'-').replace(/\u03bc/g,'µ').replace(/θ/g,'theta').replace(/Σ/g,'Sigma').replace(/→/g,'->').replace(/←/g,'<-').replace(/≤/g,'<=').replace(/≥/g,'>=');}
-function codes(s){let out=[];for(let ch of norm(s)){const c=ch.codePointAt(0);if(CP[c]!==undefined){out.push(CP[c]);continue}let d=ch.normalize('NFKD').replace(/\p{M}/gu,'');for(let z of d)out.push(CP[z.codePointAt(0)]??63)}return out}
-function hex(s){return codes(s).map(c=>c.toString(16).padStart(2,'0')).join('')}
-function width(s,f,sz){return codes(s).reduce((a,c)=>a+WIDTHS[f][c],0)*sz/1000}
+function rawCodes(s){let out=[];for(let ch of s){const c=ch.codePointAt(0);if(CP[c]!==undefined){out.push(CP[c]);continue}let d=ch.normalize('NFKD').replace(/\p{M}/gu,'');for(let z of d)out.push(CP[z.codePointAt(0)]??63)}return out}
+/* Private inline style markers are never written to the PDF. They survive wrapping
+   so the English gloss keeps real italic glyphs and font metrics. */
+const IT_START='\uE100',IT_END='\uE101';
+function richRuns(s){let italic=false,buf='',out=[];function flush(){if(buf)out.push({text:buf,italic});buf=''}for(const ch of s){if(ch===IT_START){flush();italic=true}else if(ch===IT_END){flush();italic=false}else buf+=ch}flush();return out}
+function face(f,italic){return italic?(f==='R'?'O':f==='B'?'BO':f==='T'?'I':f):f}
+function encodeRuns(runs){return runs.map(r=>r.italic?IT_START+r.text+IT_END:r.text).join('')}
+function rawHex(s){return rawCodes(s).map(c=>c.toString(16).padStart(2,'0')).join('')}
+function hex(s){return rawHex(richRuns(norm(s)).map(r=>r.text).join(''))}
+function rawWidth(s,f,sz){return rawCodes(s).reduce((a,c)=>a+WIDTHS[f][c],0)*sz/1000}
+function width(s,f,sz){let value=norm(s);return value.includes(IT_START)?richRuns(value).reduce((a,r)=>a+rawWidth(r.text,face(f,r.italic),sz),0):rawWidth(value,f,sz)}
+function wordSafe(s){return norm(s).replace(/\uE100([^\uE101]*)\uE101/g,(_,t)=>t.split(' ').map(w=>w?IT_START+w+IT_END:'').join(' '))}
+function breakWord(word,f,sz,w){
+ let out=[],part=[],len=0;
+ for(const r of richRuns(word))for(const ch of r.text){const a=rawWidth(ch,face(f,r.italic),sz);if(part.length&&len+a>w){out.push(encodeRuns(part));part=[];len=0}const tail=part[part.length-1];if(tail&&tail.italic===r.italic)tail.text+=ch;else part.push({text:ch,italic:r.italic});len+=a}
+ if(part.length)out.push(encodeRuns(part));return out;
+}
 function color(c){let a=c.replace('#','');if(a.length===3)a=a.replace(/(.)/g,'$1$1');return [0,2,4].map(i=>n(parseInt(a.slice(i,i+2),16)/255)).join(' ')}
 function lines(s,f,sz,w){
- const tokens=norm(s).split(' '),out=[];let line='';
+ const tokens=wordSafe(s).split(' '),out=[];let line='';
  for(let word of tokens){
-  if(width(word,f,sz)>w){if(line){out.push(line);line=''}let part='';for(let ch of word){if(part&&width(part+ch,f,sz)>w){out.push(part);part=''}part+=ch}line=part;continue}
+  if(width(word,f,sz)>w){if(line){out.push(line);line=''}let chunks=breakWord(word,f,sz,w);line=chunks.pop()||'';out.push(...chunks);continue}
   let next=line?line+' '+word:word;if(line&&width(next,f,sz)>w){out.push(line);line=word}else line=next;
  }
  if(line)out.push(line);return out;
@@ -52,7 +66,9 @@ class Page {
  constructor(){this.ops=[];this.links=[]}
  rect(x,y,w,h,fill,stroke=null,sw=.6,alpha=false){if(w<=0||h<=0)return;this.ops.push('q '+(alpha?'/GS82 gs ':'')+(fill?color(fill)+' rg ':'')+(stroke?color(stroke)+' RG '+n(sw)+' w ':'')+[x,H-y-h,w,h].map(n).join(' ')+' re '+(fill&&stroke?'B':fill?'f':'S')+' Q')}
  line(x,y,x2,y2,c=DEF.line,sw=.7){this.ops.push('q '+color(c)+' RG '+n(sw)+' w '+[x,H-y].map(n).join(' ')+' m '+[x2,H-y2].map(n).join(' ')+' l S Q')}
- text(s,x,y,f='R',sz=11,c=DEF.ink,align='left'){if(!norm(s))return;let tw=width(s,f,sz);if(align==='right')x-=tw;else if(align==='center')x-=tw/2;this.ops.push('BT /'+f+' '+n(sz)+' Tf '+color(c)+' rg 1 0 0 1 '+n(x)+' '+n(H-y-sz*.84)+' Tm <'+hex(s)+'> Tj ET')}
+ text(s,x,y,f='R',sz=11,c=DEF.ink,align='left'){let value=norm(s);if(!value)return;let tw=width(value,f,sz);if(align==='right')x-=tw;else if(align==='center')x-=tw/2;
+  for(const r of richRuns(value)){const font=face(f,r.italic);this.ops.push('BT /'+font+' '+n(sz)+' Tf '+color(c)+' rg 1 0 0 1 '+n(x)+' '+n(H-y-sz*.84)+' Tm <'+rawHex(r.text)+'> Tj ET');x+=rawWidth(r.text,font,sz)}
+ }
  para(s,x,y,w,f='R',sz=11,ld=sz*1.25,c=DEF.ink,align='left'){for(let l of lines(s,f,sz,w)){this.text(l,align==='center'?x+w/2:align==='right'?x+w:x,y,f,sz,c,align);y+=ld;}return y}
  image(name,x,y,w,h){this.ops.push('q '+[w,0,0,h,x,H-y-h].map(n).join(' ')+' cm /'+name+' Do Q')}
  link(x,y,w,h,target){this.links.push({x,y,w,h,target})}
@@ -92,7 +108,14 @@ class PDF {
   return new Blob(parts,{type:'application/pdf'});
  }
 }
-const q=(e,s)=>e?.querySelector(s), qa=(e,s)=>Array.from(e?.querySelectorAll(s)||[]), txt=e=>norm(e?.textContent);
+const q=(e,s)=>e?.querySelector(s), qa=(e,s)=>Array.from(e?.querySelectorAll(s)||[]);
+function txt(e){
+ if(!e)return '';
+ if(!q(e,'em.tech-term'))return norm(e.textContent);
+ const clone=e.cloneNode(true);
+ for(const term of qa(clone,'em.tech-term'))term.textContent=IT_START+norm(term.textContent)+IT_END;
+ return norm(clone.textContent);
+}
 function parseArticle(doc,url,link){
  const a=q(doc,'article.article')||q(doc,'main article');if(!a)throw Error('No se encontró el artículo '+url);
  const title=txt(q(a,'.article-heading,h1'));if(!title)throw Error('Artículo sin título: '+url);
@@ -637,5 +660,5 @@ Promise.all(Array.from({length:Math.min(4,entries.length)},worker)).then(()=>{
 })();
 
 /* Load the shared EPUB exporter and the web cover/archive view. Version both URLs with the parent script to avoid stale cached downloads. */
-(()=>{if(typeof document==='undefined'||!document.currentScript?.src)return;const parent=new URL(document.currentScript.src);for(const file of ['issue-epub.js','issue-web.js']){const s=document.createElement('script'),u=new URL(file,parent);u.searchParams.set('v',parent.searchParams.get('v')||'20270101-r4');s.src=u.href;s.defer=true;document.head.appendChild(s)}})();
+(()=>{if(typeof document==='undefined'||!document.currentScript?.src)return;const parent=new URL(document.currentScript.src);for(const file of ['issue-epub.js','issue-web.js']){const s=document.createElement('script'),u=new URL(file,parent);u.searchParams.set('v',parent.searchParams.get('v')||'20270101-r5');s.src=u.href;s.defer=true;document.head.appendChild(s)}})();
 
