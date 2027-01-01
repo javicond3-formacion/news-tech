@@ -114,6 +114,22 @@ async function issueColors(index,url){let palette={...DEF},byTheme={};let style=
  let base=colorVars(style.match(/:root\s*\{([^}]*)\}/)?.[1]||'');for(let k of ['paper','ink','muted','line'])if(base[k])palette[k]=base[k];if(base.teal)palette.accent=base.teal;if(base.soft)palette.tint=base.soft;for(let key of ['cover-top','cover-bottom','cover-accent'])if(base[key])palette[key]=base[key];
  for(let m of style.matchAll(/\[data-theme=["']([^"']+)["']\]\s*\{([^}]*)\}/g)){let v=colorVars(m[2]);byTheme[m[1]]={...palette,accent:v.section||v.teal||palette.accent,tint:v.tint||v.soft||palette.tint,mid:v['theme-mid']||palette.mid}}
  return {palette,byTheme};}
+/* Publication date is the cover's masthead; brand is the secondary line. */
+function coverMast(p,data,x,w,large){
+ const palette=data.palette||DEF, date=data.date?data.date.toLocaleLowerCase('es-ES'):data.issue;
+ const dateSize=Math.min(46,Math.floor(46*w/Math.max(w,width(date,'T',46))));
+ p.text(date,x,large?19:18,'T',dateSize,palette.ink);
+ const brandY=(large?19:18)+dateSize+9, detail=large?13:10;
+ p.text(data.brand,x,brandY,'T',large?23:20,palette.ink);
+ p.text(data.issue,x+w,brandY+6,'B',detail,palette.accent,'right');
+ const ruleY=large?113:103;
+ p.line(x,ruleY,x+w,ruleY,palette.ink,.65);
+ const strap=data.strap||'REVISTA SEMANAL DE INVESTIGACIÓN Y TECNOLOGÍA';
+ const countW=width(data.count,'B',detail)+12;
+ p.para(strap,x,ruleY+8,w-countW,'B',detail,detail*1.12,palette.ink);
+ p.text(data.count,x+w,ruleY+8,'B',detail,palette.ink,'right');
+}
+
 /* Both PDF formats share the same content, image pipeline and PDF writer.
    Their typography/pagination are intentionally independent. */
 function createPrintLayout(){
@@ -239,9 +255,7 @@ function mast(p,issue,number,palette=DEF){
 function coverPage(data,pdf,coverImage){
  const p=new Page();p.rect(0,0,W,H,DEF.paper);if(coverImage)p.image('Cover',0,0,W,H);else p.rect(0,0,W,H,'#192e50');
  const w=CW, palette=data.palette||DEF; p.rect(0,0,W,136,palette['cover-top']||'#f5f3ef',null,.6,true);
- p.text(data.strap||'REVISTA SEMANAL DE INVESTIGACIÓN Y TECNOLOGÍA',M,24,'B',8.2,palette.ink);p.text(data.issue,M+CW,24,'B',8.6,palette.ink,'right');p.line(M,40,M+CW,40,palette.ink,.65);
- let size=49;while(width(data.brand,'T',size)>w&&size>26)size-=1;p.text(data.brand,M,54,'T',size,palette.ink);
- p.text(data.date,M,113,'B',10,palette.accent);p.text(data.count,M+CW,113,'B',9,palette.ink,'right');
+ coverMast(p,data,M,w,false);
  let headline=data.headline||data.issue, summary=data.summary, hs=26, sh=ph(summary,'R',10.4,w,13.2), hh=ph(headline,'T',hs,w,hs*1.12);
  let y=H-24-sh-hh-20;p.rect(0,y-16,W,H-y+16,palette['cover-bottom']||'#101e35',null,.6,true);
  p.link(M,24,w,100,1);
@@ -389,11 +403,7 @@ function coverPage(data,pdf,coverImage){
  const p=new Page();p.rect(0,0,W,H,DEF.paper);if(coverImage)p.image('Cover',0,0,W,H);else p.rect(0,0,W,H,'#192e50');
  const w=CW,palette=data.palette||DEF;
  p.rect(0,0,W,151,palette['cover-top']||'#f5f3ef',null,.6,true);
- const issueWidth=width(data.issue,'B',13)+14;
- let strap=data.strap||'REVISTA SEMANAL DE INVESTIGACIÓN Y TECNOLOGÍA';
- p.para(strap,M,18,w-issueWidth,'B',13,15,palette.ink);p.text(data.issue,M+CW,18,'B',13,palette.ink,'right');p.line(M,51,M+CW,51,palette.ink,.65);
- let size=49;while(width(data.brand,'T',size)>w&&size>26)size-=1;p.text(data.brand,M,62,'T',size,palette.ink);
- p.text(data.date,M,126,'B',13,palette.accent);p.text(data.count,M+CW,126,'B',13,palette.ink,'right');
+ coverMast(p,data,M,w,true);
  let headline=data.headline||data.issue,summary=data.summary,hs=30,sh=ph(summary,'R',15,w,19),hh=ph(headline,'T',hs,w,hs*1.12);
  let y=H-24-sh-hh-27;p.rect(0,y-18,W,H-y+18,palette['cover-bottom']||'#101e35',null,.6,true);
  p.link(M,18,w,115,1);p.text('EN ESTA EDICIÓN',M,y,'B',13,palette['cover-accent']||'#b4d2ff');y+=21;y=p.para(headline,M,y,w,'T',hs,hs*1.12,'#ffffff')+6;
