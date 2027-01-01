@@ -328,3 +328,100 @@ function install(){
 }
 install();
 })();
+
+
+/* Continuous issue reader: the independently published HTML articles remain canonical. */
+(()=>{
+'use strict';
+if(typeof document.querySelector!=='function')return;
+const catalogue=document.querySelector('#catalogue');
+if(!catalogue||document.getElementById('lectura'))return;
+const links=[...catalogue.querySelectorAll('a.article-link[href]')];
+if(!links.length)return;
+const style=document.createElement('style');
+style.textContent=`
+.issue-reader{margin:64px auto 0;max-width:980px;min-width:0}
+.issue-reader>.reader-heading{border-bottom:2px solid var(--ink);padding-bottom:14px;margin:0 0 28px}
+.reader-piece{min-width:0;scroll-margin-top:100px;margin:0 0 56px}
+.reader-piece+.reader-piece{padding-top:36px;border-top:1px solid var(--line)}
+.reader-piece .article{max-width:none;width:100%;margin:0;min-width:0}
+.reader-piece .article img{max-width:100%}
+.reader-piece .article figure{max-width:100%}
+.reader-tools{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;margin-top:18px;font:13px/1.5 system-ui,sans-serif;color:var(--muted)}
+.reader-tools a,.reader-placeholder a{text-decoration:underline;text-underline-offset:3px}
+.reader-placeholder{padding:18px 0;color:var(--muted);font:14px/1.5 system-ui,sans-serif}
+@media(max-width:600px){.issue-reader{margin-top:42px}.reader-piece{scroll-margin-top:120px;margin-bottom:32px}.reader-piece+.reader-piece{padding-top:22px}}
+@media print{.issue-reader{margin:0;max-width:none}.reader-heading,.reader-tools,.reader-placeholder{display:none!important}.reader-piece,.reader-piece+.reader-piece{border:0;padding:0;margin:0;break-before:page}.reader-piece .article{break-before:auto}}
+`;
+document.head.appendChild(style);
+const reader=document.createElement('section');
+reader.id='lectura';reader.className='issue-reader';reader.setAttribute('aria-label','Lectura continua de la edición');
+const title=document.createElement('h2');title.className='reader-heading';title.textContent='Revista completa';reader.append(title);
+catalogue.after(reader);
+const entries=[],byUrl=new Map();
+for(const link of links){
+ const url=new URL(link.getAttribute('href'),location.href);
+ if(url.origin!==location.origin||!/^https?:$/.test(url.protocol))continue;
+ url.hash='';
+ const slug=url.pathname.split('/').filter(Boolean).pop().replace(/\.html$/i,'');
+ const piece=document.createElement('div');piece.className='reader-piece';piece.id='lectura-'+slug;
+ if(document.getElementById(piece.id))piece.id+='-'+(entries.length+1);
+ const fallback=document.createElement('a');fallback.href=url.href;
+ fallback.textContent=link.querySelector('.article-title')?.textContent.trim()||link.textContent.trim();
+ const placeholder=document.createElement('p');placeholder.className='reader-placeholder';placeholder.append('Cargando: ',fallback);
+ piece.append(placeholder);reader.append(piece);
+ const item={url,piece,placeholder,fallback};entries.push(item);byUrl.set(url.href,item);
+}
+function jump(piece){
+ history.pushState(null,'','#'+encodeURIComponent(piece.id));piece.scrollIntoView({block:'start'});
+}
+document.addEventListener('click',e=>{
+ if(e.defaultPrevented||e.button!==0||e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;
+ const a=e.target.closest('a[href]');if(!a||!a.closest('#catalogue,.cover-actions,.feature'))return;
+ if(a.target&&a.target!=='_self')return;
+ const url=new URL(a.href,location.href);url.hash='';
+ const item=byUrl.get(url.href);if(!item)return;
+ e.preventDefault();jump(a.closest('.cover-actions')?reader:item.piece);
+});
+const start=document.querySelector('.cover-actions a.solid');
+if(start)start.textContent='Leer revista completa';
+function rebase(article,url){
+ article.querySelectorAll('script,iframe,object,embed,base,link,meta').forEach(el=>el.remove());
+ for(const node of [article,...article.querySelectorAll('*')]){
+  for(const attr of [...node.attributes]){
+   if(/^on/i.test(attr.name))node.removeAttribute(attr.name);
+   else if(['href','src','poster','xlink:href'].includes(attr.name)){
+    const value=attr.value;if(!value||value.startsWith('#'))continue;
+    try{const absolute=new URL(value,url);if(['http:','https:','mailto:','data:','tel:'].includes(absolute.protocol))node.setAttribute(attr.name,absolute.href);else node.removeAttribute(attr.name)}catch{node.removeAttribute(attr.name)}
+   }else if(attr.name==='srcset'){node.removeAttribute('srcset')}
+  }
+ }
+}
+async function loadEntry(item){
+ try{
+  const response=await fetch(item.url.href,{credentials:'same-origin'});
+  if(!response.ok)throw Error('HTTP '+response.status);
+  const doc=new DOMParser().parseFromString(await response.text(),'text/html');
+  const source=doc.querySelector('article.article')||doc.querySelector('main article');
+  if(!source)throw Error('Artículo no encontrado');
+  rebase(source,item.url.href);
+  source.querySelectorAll('.page-navigation').forEach(el=>el.remove());
+  const article=document.importNode(source,true);
+  item.placeholder.replaceWith(article);
+  const tools=document.createElement('div');tools.className='reader-tools';
+  const index=document.createElement('a');index.href='#catalogue';index.textContent='Volver al índice';
+  const permalink=document.createElement('a');permalink.href=item.url.href;permalink.textContent='Abrir artículo individual';
+  tools.append(index,permalink);item.piece.append(tools);
+ }catch(err){
+  item.placeholder.replaceChildren('No se pudo cargar en la lectura continua. ',item.fallback);
+  console.warn('Research & Tech: ',item.url.href,err);
+ }
+}
+let next=0;
+async function worker(){while(next<entries.length){const item=entries[next++];await loadEntry(item)}}
+Promise.all(Array.from({length:Math.min(4,entries.length)},worker)).then(()=>{
+ if(location.hash.startsWith('#lectura-')){
+  try{document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({block:'start'})}catch{}
+ }
+});
+})();
