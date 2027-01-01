@@ -34,7 +34,7 @@ const themes={
 };
 const enc=new TextEncoder(), ascii=s=>enc.encode(s);
 const n=v=>String(Math.round(v*1000)/1000);
-function norm(s){return String(s??'').replace(/\s+/g,' ').trim().normalize('NFC').replace(/[\u2010\u2011]/g,'-').replace(/\u2212/g,'−').replace(/−/g,'-').replace(/\u03bc/g,'µ').replace(/→/g,'->').replace(/←/g,'<-').replace(/≤/g,'<=').replace(/≥/g,'>=');}
+function norm(s){return String(s??'').replace(/\s+/g,' ').trim().normalize('NFC').replace(/[\u2010\u2011]/g,'-').replace(/\u2212/g,'−').replace(/−/g,'-').replace(/\u03bc/g,'µ').replace(/θ/g,'theta').replace(/Σ/g,'Sigma').replace(/→/g,'->').replace(/←/g,'<-').replace(/≤/g,'<=').replace(/≥/g,'>=');}
 function codes(s){let out=[];for(let ch of norm(s)){const c=ch.codePointAt(0);if(CP[c]!==undefined){out.push(CP[c]);continue}let d=ch.normalize('NFKD').replace(/\p{M}/gu,'');for(let z of d)out.push(CP[z.codePointAt(0)]??63)}return out}
 function hex(s){return codes(s).map(c=>c.toString(16).padStart(2,'0')).join('')}
 function width(s,f,sz){return codes(s).reduce((a,c)=>a+WIDTHS[f][c],0)*sz/1000}
@@ -159,7 +159,12 @@ function arrow(p,x1,y1,x2,y2,c){
 function figureInner(p,f,a,x,y,w,s=1){
  const t=theme(a),small=w<275, title=txt(q(f,'h2,h3'));let fs=(small?12.4:15.5)*s, sub=9.1*s;
  if(title)y=p.para(title,x,y,w,'T',fs,fs*1.14,t.ink)+9*s;
- if(q(f,'.bar-grid')){
+ const embedded=a.figureImages?.get(f);
+ if(embedded){
+  let iw=w,ih=iw*embedded.h/embedded.w;
+  if(ih>235*s){ih=235*s;iw=ih*embedded.w/embedded.h}
+  p.image(embedded.name,x+(w-iw)/2,y,iw,ih);y+=ih+8*s;
+ }else if(q(f,'.bar-grid')){
   let rows=qa(f,'.bar-row');for(let [i,r] of rows.entries()){
    let label=txt(r.firstElementChild),val=txt(q(r,'strong')),pct=parseFloat(q(r,'.bar-fill')?.style.getPropertyValue('--w'))||0;
    let barH=12*s;
@@ -197,7 +202,20 @@ function figureInner(p,f,a,x,y,w,s=1){
 function figure(p,f,a,x,y,w,s=1){let pad=9*s, inner=new Page();let end=figureInner(inner,f,a,x+pad,y+pad,w-2*pad,s)+pad;
  p.rect(x,y,w,end-y,'#ffffff',theme(a).line,.75);p.append(inner);return end+9*s;
 }
+function illustratedArticle(p,a,y,s){
+ let t=theme(a);y=header(p,a,M,y,CW,s,true);
+ if(a.lead)y=p.para(a.lead,M,y,CW,'I',12.6*s,15.1*s,t.ink)+7*s;
+ let methods=a.figs.filter(f=>a.figureImages.has(f)),other=a.figs.filter(f=>!a.figureImages.has(f));
+ for(let f of methods)y=figure(p,f,a,M,y,CW,s);
+ if(a.blocks.length)y=body(p,a.blocks.slice(0,1),M,y,CW,s,true);
+ let gap=17,left=Math.round(CW*.56),right=CW-left-gap, start=y;
+ let l=body(p,a.blocks.slice(1),M,start,left,s,true),r=start;
+ for(let f of other)r=figure(p,f,a,M+left+gap,r,right,s);
+ y=Math.max(l,r);
+ y=note(p,a,M,y,CW,s);return sources(p,a,M,y,CW,s,false);
+}
 function article(p,a,y,s=1,compact=false){
+ if(a.figureImages?.size)return illustratedArticle(p,a,y,s);
  y=header(p,a,M,y,CW,s,compact);let t=theme(a);
  if(compact){
   const gap=17, left=303, right=CW-left-gap, start=y;
@@ -256,12 +274,20 @@ function makeArticlePages(articles,issue,tocCount){
  let pages=[],starts=[],i=0;
  while(i<articles.length){
   let a=articles[i], p=new Page();mast(p,issue,pages.length+tocCount+2,a.basePalette||DEF);let y=61, count=1, success=false;
-  if(a.brief&&articles[i+1]?.brief){for(let s of [1,.96,.94,.92,.9,.89]){let tmp=new Page(),end=article(tmp,a,y,s,true);let start2=end+15;tmp.line(M,start2-7,M+CW,start2-7,DEF.muted,.9);let end2=article(tmp,articles[i+1],start2,s,true);if(end2<=BOTTOM){p.append(tmp);count=2;success=true;break}}}
+  if(a.brief&&articles[i+1]?.brief&&!a.figureImages?.size&&!articles[i+1]?.figureImages?.size){for(let s of [1,.96,.94,.92,.9,.89]){let tmp=new Page(),end=article(tmp,a,y,s,true);let start2=end+15;tmp.line(M,start2-7,M+CW,start2-7,DEF.muted,.9);let end2=article(tmp,articles[i+1],start2,s,true);if(end2<=BOTTOM){p.append(tmp);count=2;success=true;break}}}
   if(!success){for(let s of [1,.97,.94,.91,.9]){let tmp=new Page(),end=article(tmp,a,y,s,false);if(end<=BOTTOM){p.append(tmp);success=true;break}}}
   let start=pages.length;for(let j=0;j<count;j++)starts.push(start);
   if(success)pages.push(p);else pages.push(...longArticle(a,issue,pages.length+tocCount+1));i+=count;
  }
  return {pages,starts};
+}
+async function loadFigure(url){
+ if(url.origin!==location.origin)throw Error('Figura externa no permitida.');
+ let r=await fetch(url,{credentials:'same-origin'});if(!r.ok)throw Error('No se pudo cargar una figura de metodología ('+r.status+').');
+ let blob=await r.blob();let bmp;try{bmp=await createImageBitmap(blob)}catch{bmp=await new Promise((ok,no)=>{let img=new Image(),u=URL.createObjectURL(blob);img.onload=()=>{URL.revokeObjectURL(u);ok(img)};img.onerror=()=>{URL.revokeObjectURL(u);no(Error('No se pudo abrir una figura de metodología.'))};img.src=u})}
+ const iw=bmp.naturalWidth||bmp.width,ih=bmp.naturalHeight||bmp.height;if(!iw||!ih)throw Error('Figura de metodología sin dimensiones.');
+ const cn=document.createElement('canvas'),pw=1600,hh=Math.round(pw*ih/iw);cn.width=pw;cn.height=hh;let ctx=cn.getContext('2d');ctx.fillStyle='#fff';ctx.fillRect(0,0,pw,hh);ctx.drawImage(bmp,0,0,pw,hh);bmp.close?.();
+ const jpeg=await new Promise(resolve=>cn.toBlob(resolve,'image/jpeg',.95));if(!jpeg)throw Error('No se pudo convertir una figura de metodología.');return {bytes:new Uint8Array(await jpeg.arrayBuffer()),w:pw,h:hh};
 }
 async function loadCover(url){
  if(!url)return null;let r=await fetch(url,{credentials:'same-origin'});if(!r.ok)throw Error('No se pudo cargar la portada.');
@@ -283,6 +309,8 @@ async function generate(url,progress=()=>{}){
  let data={palette,brand:title,strap:txt(q(cover,'.edition-line span')),issue:day.replace('-',' / '),date:txt(meta[0]),count:txt(meta[1])||count+' ARTÍCULOS',headline:txt(q(cover,'.artwork-coverline h2')),summary:txt(q(cover,'.artwork-coverline p'))};
  progress('Maquetando el PDF…');await new Promise(r=>setTimeout(r,0));
  let pdf=new PDF();if(coverImage)pdf.jpeg('Cover',coverImage.bytes,coverImage.w,coverImage.h);
+ let seq=0,images=new Map();for(let a of articles){a.figureImages=new Map();for(let f of a.figs){let el=q(f,'img[src]');if(!el)continue;let u=new URL(el.getAttribute('src'),a.url);let data=images.get(u.href);if(!data){data=await loadFigure(u);data.name='Figure'+(++seq);pdf.jpeg(data.name,data.bytes,data.w,data.h);images.set(u.href,data)}a.figureImages.set(f,data)}}
+
  let tc=1, ap=makeArticlePages(articles,day,tc),tocs=tocPages(articles,day,ap.starts,tc);
  if(tocs.length!==tc){tc=tocs.length;ap=makeArticlePages(articles,day,tc);tocs=tocPages(articles,day,ap.starts,tc)}
  pdf.add(coverPage(data,pdf,coverImage));tocs.forEach(p=>pdf.add(p));ap.pages.forEach(p=>pdf.add(p));
