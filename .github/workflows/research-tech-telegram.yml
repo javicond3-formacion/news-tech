@@ -10,12 +10,6 @@ on:
         description: 'Semana de la revista (ej. 2026-W51)'
         required: true
         type: string
-      format:
-        description: 'Formato de entrega'
-        type: choice
-        options: [both, pdf, epub]
-        default: both
-        required: true
 permissions:
   contents: read
 jobs:
@@ -57,5 +51,4 @@ jobs:
           BEFORE_SHA: ${{ github.event.before }}
           AFTER_SHA: ${{ github.sha }}
           ISSUE_WEEK: ${{ inputs.week }}
-          ISSUE_FORMAT: ${{ inputs.format }}
         run: python scripts/send_magazine_telegram.py
