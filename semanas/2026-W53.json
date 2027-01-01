@@ -1,0 +1,75 @@
+{
+  "semana": "2026-W53",
+  "entradas": [
+    {
+      "tipo": "noticia",
+      "edicion": "2027-01-01",
+      "post": "https://javicond3-formacion.github.io/noticias_tecnologia/2027-01-01-noticias-tecnologia-semana.html",
+      "noticias": [
+        {
+          "titulo": "SpaceX abre la beta de Grok 5: 576.000 tokens de contexto y respuestas más rápidas",
+          "fuente": "Documentación de Grok 5, 9to5Mac, The Verge",
+          "fecha": "2026-12-31",
+          "seccion": "Topics",
+          "tema": "IA, SpaceX, Grok 5, modelos frontera",
+          "url": "https://docs.grok.com/developers/grok-5-beta",
+          "resumen": "SpaceX publicó el 31 de diciembre la beta de Grok 5, su modelo frontera para programación y tareas agénticas. Según su documentación para desarrolladores, el acceso por API está limitado a equipos empresariales seleccionados; 9to5Mac añade que la beta también está abierta a suscriptores Ultra y a invitados. Acepta texto e imagen y devuelve texto, con 576.000 tokens de contexto entre entrada y salida, hasta 128.000 de salida, razonamiento en cuatro niveles y herramientas de búsqueda web, búsqueda en X y ejecución de código."
+        },
+        {
+          "titulo": "Google confirma el robo de código de Gemini 4 Hydrogen y Carbon y el FBI entra en la investigación",
+          "fuente": "Google, The Verge, Xataka",
+          "fecha": "2026-12-24/30",
+          "seccion": "Topics",
+          "tema": "IA, seguridad, Google, Gemini, robo de código",
+          "url": "https://blog.google/innovation-and-ai/technology/safety-security/unauthorized-exfiltration-testing-environment/",
+          "resumen": "Entre el 24 y el 25 de diciembre, un atacante entró en un entorno de pruebas en la nube, aislado, donde se alojaban modelos Gemini, y obtuvo copias del código de Gemini 4 Hydrogen y Gemini 4 Carbon, según el comunicado de Google del 29 de diciembre firmado por Heather Adkins y Chris Betz. El acceso se apoyó en una vulnerabilidad relacionada con la credencial de un empleado. Google cortó la entrada y declaró el incidente ante la SEC como incidente de ciberseguridad material."
+        },
+        {
+          "titulo": "Nvidia financió a las neocloud que compran sus chips; en 2027 puede dejarlas sin red",
+          "fuente": "The Verge, Morningstar",
+          "fecha": "2026-12-30",
+          "seccion": "Topics",
+          "tema": "IA, Nvidia, neocloud, financiación",
+          "url": "https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing",
+          "resumen": "Las neocloud, entre ellas CoreWeave, Crusoe, Lambda, Nebius, Nscale, GMI Cloud, Volta e IREN según los datos de Pitchbook que cita The Verge, compran chips a Nvidia y alquilan cómputo. Nvidia no solo les vende: invierte en ellas, les asegura demanda y rescató la salida a bolsa de CoreWeave, de la que era el cuarto mayor cliente cuando se estrenó en bolsa. Morningstar cifra en hasta 32.000 millones de dólares el compromiso de Nvidia de comprar capacidad no vendida, y precisa que solo se activa cuando la neocloud cierra su financiación."
+        },
+        {
+          "titulo": "Codex Cloud previsualiza apps de iPhone desde el propio móvil, sin Mac",
+          "fuente": "9to5Mac, Xataka",
+          "fecha": "2026-12-28/29",
+          "seccion": "Topics",
+          "tema": "IA, OpenAI, Codex, iOS",
+          "url": "https://9to5mac.com/2026/12/28/codex-cloud-iphone-ipad-app-previews/",
+          "resumen": "OpenAI añadió el 28 de diciembre a Codex Cloud una vista previa interactiva de apps para iPhone y iPad: se describe la aplicación en ChatGPT, se prueba en el navegador junto al chat y se piden cambios sin salir del móvil. Funciona en los planes Plus, Pro y Business con acceso a Codex Cloud, y el entorno en la nube se crea antes desde la web o el ordenador, según 9to5Mac."
+        },
+        {
+          "titulo": "La FCC autoriza 88.000 satélites de centros de datos en órbita a Starcloud, el segundo permiso en un mes",
+          "fuente": "FCC, GeekWire",
+          "fecha": "2026-12-31",
+          "seccion": "General",
+          "tema": "Espacio, centros de datos, FCC, Starcloud",
+          "url": "https://www.fcc.gov/document/fcc-authorizes-starcloud-data-centers-space",
+          "resumen": "La Comisión Federal de Comunicaciones de EE. UU. aprobó el 31 de diciembre la solicitud de Starcloud para operar hasta 88.000 satélites de procesamiento de IA en órbita, en la orden DA-26-1400. Es el segundo permiso de este tipo en poco más de un mes: en noviembre autorizó la red Starmind de SpaceX, con hasta un millón de satélites. Al autorizar un segundo conjunto de centros de datos en el espacio, dijo el presidente de la FCC, Brendan Carr, la comisión actúa para impulsar el liderazgo de EE. UU. en el espacio y en superinteligencia."
+        },
+        {
+          "titulo": "Android pasa el intercambio de claves de TLS a híbrido poscuántico en Android 12 y posteriores",
+          "fuente": "Android Developers, The Hacker News",
+          "fecha": "2026-12-29/31",
+          "seccion": "General",
+          "tema": "Android, criptografía poscuántica, TLS",
+          "url": "https://developer.android.com/blog/posts/securing-androids-network-connections-for-the-quantum-era",
+          "resumen": "Google está desplegando X25519MLKEM768 como mecanismo preferido de intercambio de claves TLS 1.3 en dispositivos Android 12 y posteriores, de forma gradual a lo largo de enero de 2027 y sin que el usuario tenga que cambiar nada, según el blog de Android para desarrolladores. El esquema combina X25519, clásico, con ML-KEM-768, el estándar poscuántico del NIST."
+        },
+        {
+          "titulo": "Tesla muestra Optimus Gen 3 jugando al fútbol y asegura que todo es autónomo",
+          "fuente": "Business Insider, The Verge",
+          "fecha": "2026-12-31",
+          "seccion": "General",
+          "tema": "Robótica, Tesla, Optimus",
+          "url": "https://www.businessinsider.com/tesla-optimus-humanoid-robot-soccer-match-deterity-video-2026-12",
+          "resumen": "Tesla publicó el 31 de diciembre los primeros vídeos de Optimus Gen 3, su tercera generación de humanoide. En uno, dos robots juegan un partido uno contra uno de unos tres minutos que acaba 4-1; en otros, cargan un sofá entre dos, meten objetos pequeños en un contenedor y uno introduce un tornillo grande con la mano, según Business Insider. La empresa afirma que todo lo que se ve es autónomo, sin teleoperación, y que se ejecuta con las cámaras y el cómputo del propio robot."
+        }
+      ]
+    }
+  ]
+}
